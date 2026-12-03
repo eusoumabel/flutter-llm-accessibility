@@ -129,3 +129,15 @@ Após a recarga da cota do Gemini, as chamadas que faltavam foram refeitas; a ro
 
 ### Próximo passo
 Completar o mapeamento manual, revisar os candidatos do ground truth e decidir a rodada 3 e a repetição de estabilidade.
+
+## 2026-12-02 (rodada 3)
+
+### Decisão
+- ADR-R024 (linha de base com ferramentas tradicionais) e ADR-R025 (revisão assistida do mapeamento) aceitas.
+- Rascunho dos prompts v3 (ADR-R026, proposto): violação única garantida pelo esquema, confiança definida, idioma isolado e comportamento padrão do Flutter no P1. Os prompts ainda estão em discussão.
+
+### Problema
+- O esquema v3 com `violation` como objeto ou `null` foi testado antes da execução com os dois provedores, nos dois prompts e nas duas variantes da SEM_016: todas as respostas foram JSON válido.
+
+### Próximo passo
+Fechar os prompts v3 com as pesquisadoras antes de qualquer execução.
