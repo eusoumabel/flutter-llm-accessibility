@@ -21,6 +21,7 @@ from openpyxl.styles import Font
 from build_pilot_review import describe_violations, load_samples, numbered_code, style_sheet
 from calculate_metrics import load_ground_truth
 from map_types import MAPPING_PATH
+from normalize_results import response_violations
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "results" / "raw"
@@ -50,7 +51,7 @@ def describe_response(record: dict | None, round_name: str, mapping: dict) -> tu
         return "-", "-"
     if record.get("status") != "ok":
         return f"[{record.get('status')}]", "INV"
-    items = [v for v in record["response"].get("violations", []) if isinstance(v, dict)]
+    items = response_violations(record["response"])
     if not items:
         return "Sem violação", "N"
     parts = []
