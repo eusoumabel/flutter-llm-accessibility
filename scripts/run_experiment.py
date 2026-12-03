@@ -148,9 +148,14 @@ def parse_response(content: str) -> tuple[dict, bool]:
         parsed = json.loads(content)
     except json.JSONDecodeError:
         return {"violations": [], "raw_text": content}, False
-    if not isinstance(parsed, dict) or not isinstance(parsed.get("violations"), list):
+    if not isinstance(parsed, dict):
         return {"violations": [], "raw_text": content}, False
-    return parsed, True
+    # Schemas v1/v2 return a list under "violations"; v3 returns one object or null under "violation".
+    if isinstance(parsed.get("violations"), list):
+        return parsed, True
+    if "violation" in parsed and (parsed["violation"] is None or isinstance(parsed["violation"], dict)):
+        return parsed, True
+    return {"violations": [], "raw_text": content}, False
 
 
 def call_gemini(client, settings: dict, final_prompt: str, schema: dict) -> dict:

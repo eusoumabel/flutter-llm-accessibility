@@ -24,6 +24,8 @@ from pathlib import Path
 from openpyxl import Workbook
 from openpyxl.styles import Alignment, Font, PatternFill
 
+from normalize_results import response_violations
+
 ROOT = Path(__file__).resolve().parent.parent
 SAMPLES_DIR = ROOT / "dataset" / "samples"
 RAW_DIR = ROOT / "results" / "raw"
@@ -110,7 +112,7 @@ def main():
         for letter, (path, record) in zip(letters, records):
             if record.get("status") != "ok":
                 continue
-            reported = [v for v in record["response"].get("violations", []) if isinstance(v, dict)]
+            reported = response_violations(record["response"])
             if not reported:
                 continue
             flagged += 1
