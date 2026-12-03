@@ -11,6 +11,20 @@ RAW_ROOT = ROOT / "results" / "raw"
 NORMALIZED_ROOT = ROOT / "results" / "normalized"
 
 
+def response_violations(response) -> list[dict]:
+    """The violations of a response, as a list, for both response schemas.
+
+    Schemas v1 and v2 return a list under "violations"; schema v3 returns a single
+    object, or null, under "violation".
+    """
+    if not isinstance(response, dict):
+        return []
+    if "violation" in response:
+        item = response["violation"]
+        return [item] if isinstance(item, dict) else []
+    return [item for item in response.get("violations", []) if isinstance(item, dict)]
+
+
 def iterate_raw_records():
     for raw_file in sorted(RAW_ROOT.rglob("run_*.json")):
         with raw_file.open("r", encoding="utf-8") as handle:
@@ -21,8 +35,7 @@ def main():
     count = 0
     for raw_file, record in iterate_raw_records():
         response = record.get("response", {})
-        violations = response.get("violations", []) if isinstance(response, dict) else []
-        violations = [item for item in violations if isinstance(item, dict)]
+        violations = response_violations(response)
         status = record.get("status", "ok")
         request = record.get("request", {})
         normalized = {

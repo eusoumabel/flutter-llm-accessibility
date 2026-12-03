@@ -400,7 +400,7 @@ Data:
 
 ## ADR-R024 — Linha de base com ferramentas tradicionais
 
-Status: Proposto
+Status: Aceito
 
 Contexto:
 O objetivo O4 compara a abordagem com LLM às ferramentas tradicionais do ecossistema Flutter, que ainda não tinham sido executadas no dataset.
@@ -422,3 +422,55 @@ Consequências:
 
 Data:
 2026-11-22
+
+## ADR-R025 — Encerramento em duas rodadas e revisão assistida do mapeamento
+
+Status: Aceito (o encerramento em duas rodadas foi alterado pela ADR-R026)
+
+Contexto:
+Com a apresentação final em 2026-12-07, restavam 99 tipos previstos sem subcategoria definida (vazios ou com mais de uma) e 13 variantes candidatas à revisão do ground truth (ADR-R023).
+
+Decisão:
+- O estudo seria encerrado com as rodadas 1 e 2; a ADR-R026 acrescentou a rodada 3.
+- Os tipos pendentes recebem uma sugestão de subcategoria gerada pelo Claude, que aplica as regras de desempate da anotação ([annotation_guidelines.md](annotation_guidelines.md)) à afirmação do modelo (tipo e explicação), sem acesso ao ground truth da variante. Afirmações dentro de semântica ou interação, mas fora das oito subcategorias, recebem só a categoria; as que não são de semântica nem de interação (contraste, escala de texto, localização, feedback visual, comportamento funcional) ficam fora do escopo.
+- Cada sugestão é confirmada ou alterada pelas pesquisadoras, item a item, e só então entra no mapeamento como `manual`.
+- Uma amostra de 30 tipos mapeados automaticamente (semente 20261202) é classificada pelas pesquisadoras sem ver a resposta do script, e a concordância é reportada.
+- As 13 variantes candidatas são revisadas pelas pesquisadoras, com a decisão e a justificativa registradas no research log.
+
+Motivo:
+A sugestão acelera a revisão sem tirar a decisão das pesquisadoras, e a amostra cega mede a qualidade do mapeamento automático que não foi revisado item a item.
+
+Consequências:
+- A sugestão pode ancorar a decisão das pesquisadoras; a proporção de sugestões alteradas é reportada.
+
+Data:
+2026-12-02
+
+## ADR-R026 — Rodada 3: prompts v3
+
+Status: Proposto
+
+Contexto:
+A análise das rodadas 1 e 2 mostrou três fontes de falso positivo que o prompt pode atacar: a confiança informada pelo Gemini não separa acertos de erros (quase sempre `high`, inclusive em código correto); o pedido de resposta em português levou o Gemini a apontar textos em inglês do componente como problema de localização; e parte das afirmações em código correto interpreta errado o comportamento padrão dos widgets (por exemplo, `excludeSemantics`). Além disso, a resposta única da rodada 2 era só uma instrução, verificada depois por `predicted_count`. Uma primeira execução da rodada 3, que voltava a pedir todas as violações, foi interrompida e descartada antes da análise.
+
+Decisão:
+Os prompts e o esquema v3 partem dos v2 e mudam quatro elementos:
+- esquema: `violation` passa a ser um único objeto, ou `null` quando não há violação, em vez de uma lista; a resposta única passa a ser garantida pelo esquema;
+- P0 e P1: definição explícita dos níveis de confiança (alta: visível no código; média: decorre do comportamento padrão documentado de um widget; baixa: depende de informação fora do código);
+- P0 e P1: o idioma dos textos do componente não é problema de acessibilidade e não deve ser reportado;
+- P1: um bloco com o comportamento semântico padrão dos widgets do Flutter 3.41 (controles Material, `IconButton` com `tooltip`, `Tooltip` externo, `GestureDetector`/`InkWell`/`ListTile`, `excludeSemantics`, `ExcludeSemantics`, `MergeSemantics`, `Image` e alvo de 48 dp).
+Modelos e parâmetros não mudam (ADR-R017); uma execução (ADR-R020).
+
+Hipóteses, verificadas contra a rodada 2 com a bateria da ADR-R023:
+- H1: desaparecem os itens de localização em código correto, sobretudo no Gemini P0.
+- H2: a confiança passa a separar acertos de erros também no Gemini (precisão nos itens `high` maior que a precisão geral).
+- H3: o código correto acusado pelo Gemini P1 diminui, por efeito do bloco de comportamento padrão.
+- H4: todas as respostas têm no máximo uma violação.
+
+Consequências:
+- Assim como na rodada 2, a rodada 3 muda mais de um elemento; a definição de confiança e o isolamento do idioma valem para os dois prompts, e o bloco do Flutter só para o P1, de modo que a diferença P1 − P0 da rodada 3 reflete também esse bloco.
+- O bloco do Flutter descreve o comportamento padrão dos widgets, não as regras de desempate da anotação; o P0 continua sem a taxonomia.
+- Os scripts leem os dois formatos de resposta (lista e objeto) por `response_violations` em `normalize_results.py`.
+
+Data:
+2026-12-02
