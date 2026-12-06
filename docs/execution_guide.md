@@ -256,20 +256,6 @@ A comparação entre rodadas segue a ADR-R023.
 
    A planilha `analysis/round_comparison/comparacao_round_01_round_02.xlsx` tem uma linha por variante e a aba `Mudanças`, só com as variantes cujo resultado mudou.
 
-## 9.1 Aplicar a revisão das pesquisadoras
-
-As decisões tomadas na página de revisão são aplicadas com:
-
-```bash
-REVIEW_KEY=<sha256 da senha da revisão> python3 scripts/apply_review.py --fetch --dry-run   # confere sem gravar
-REVIEW_KEY=<sha256 da senha da revisão> python3 scripts/apply_review.py --fetch
-python3 scripts/validate_dataset.py
-python3 scripts/generate_ground_truth.py
-python3 scripts/compare_rounds.py --rounds round_01 round_02 round_03
-```
-
-O script grava a exportação em `analysis/review/decisions.json`, marca os tipos revisados como `manual`, `manual_generic` ou `manual_out_of_scope` em `analysis/type_mapping/type_mapping.csv`, acrescenta ao `metadata.json` as violações confirmadas na revisão do ground truth e escreve `analysis/review/review_report.md` com a concordância da amostra cega.
-
 ## 10. Linha de base com ferramentas tradicionais (O4)
 
 Requer o [fvm](https://fvm.app) e o Flutter 3.41.8 instalado por ele (`fvm install 3.41.8`, ADR-R009).

@@ -15,7 +15,7 @@ complete by hand (ADR-R023):
 - anything else is left with an empty ``method`` for manual classification.
 
 Rows whose method starts with ``manual`` (``manual``, ``manual_generic``,
-``manual_out_of_scope``, written by apply_review.py) are never overwritten, so the script can be run again
+``manual_out_of_scope``) are never overwritten, so the script can be run again
 after new results arrive.
 """
 

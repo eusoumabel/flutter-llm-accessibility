@@ -153,7 +153,7 @@ Execução da rodada 3 (332 chamadas) e inclusão dos itens da rodada 3 na pági
 ## 2026-12-03 (revisão das pesquisadoras)
 
 ### Atividade
-Mabel e J concluíram a revisão na página revisao-eusoumabel.web.app (118 tipos do mapeamento, 30 da amostra cega e 14 candidatas ao ground truth, divididos igualmente). As decisões foram exportadas para `analysis/review/decisions.json` e aplicadas com `scripts/apply_review.py`; as métricas das três rodadas foram recalculadas. Relatório: `analysis/review/review_report.md`.
+Mabel e J concluíram a revisão na página revisao-eusoumabel.web.app (118 tipos do mapeamento, 30 da amostra cega e 14 candidatas ao ground truth, divididos igualmente). As decisões foram exportadas para `analysis/review/decisions.json` e aplicadas ao mapeamento e ao ground truth; as métricas das três rodadas foram recalculadas. Relatório: `analysis/review/review_report.md`.
 
 ### Decisão
 - Mapeamento: 25 das 118 sugestões (21%) foram alteradas pelas pesquisadoras; todos os tipos estão classificados como `manual*`.
