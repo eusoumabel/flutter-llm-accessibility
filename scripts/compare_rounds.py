@@ -98,8 +98,8 @@ def summarize_round(round_name: str, truth: dict, principal: dict, mapping: dict
         mapped = [mapping.get((round_name, pred["model"], pred["prompt"], t), {}) for t in types]
         for entry in mapped:
             method = entry.get("method", "")
-            group["out_of_scope"] += method == "out_of_scope"
-            group["generic"] += method == "generic"
+            group["out_of_scope"] += method in ("out_of_scope", "manual_out_of_scope")
+            group["generic"] += method in ("generic", "manual_generic")
             group["unmapped"] += method in ("", "auto_multi")
         if not expected:
             group["items_in_correct"] += len(types)
@@ -198,11 +198,15 @@ def main():
 
     truth = load_ground_truth()
     codes, severity_of = load_taxonomy()
-    principal = {
-        (sample_id, variant): codes[meta["subcategory"]]
-        for sample_id, (_, meta) in load_samples().items()
-        for variant, gt in meta["ground_truth"].items() if gt["has_violation"]
-    }
+    # The sample's principal subcategory (ADR-R005), unless the variant does not contain it,
+    # as when a violation was added in the ground-truth review (ADR-R025): then its first one.
+    principal = {}
+    for sample_id, (_, meta) in load_samples().items():
+        for variant, gt in meta["ground_truth"].items():
+            if gt["has_violation"]:
+                ids = [v["id"] for v in gt["violations"]]
+                main_code = codes[meta["subcategory"]]
+                principal[(sample_id, variant)] = main_code if main_code in ids else ids[0]
     mapping = load_mapping()
 
     rounds = list(dict.fromkeys(args.rounds))

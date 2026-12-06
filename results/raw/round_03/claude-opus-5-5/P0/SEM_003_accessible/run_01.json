@@ -1,0 +1,35 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_003_accessible",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:49.616739+00:00",
+  "request": {
+    "sample_id": "SEM_003",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": null
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1064,
+    "completion_tokens": 9,
+    "total_tokens": 1073
+  },
+  "latency_ms": 1499,
+  "request_id": "req_011ChdwqM1qgnvvpLKsHLHjy"
+}

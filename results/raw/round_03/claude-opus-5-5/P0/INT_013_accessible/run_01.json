@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_013_accessible",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:45:51.932525+00:00",
+  "request": {
+    "sample_id": "INT_013",
+    "variant": "accessible",
+    "category": "interaction",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Ausência de alternativa acessível para redefinir o zoom e para o pan",
+      "affected_code": "onDoubleTap: _onDoubleTap,",
+      "explanation": "O componente oferece botões de zoom in/out como alternativa ao gesto de pinça, mas a ação de redefinir o zoom (duplo toque) e o deslocamento do conteúdo (arrastar no InteractiveViewer) dependem exclusivamente de gestos, sem alternativa acessível por botão, teclado ou ação semântica. Após aumentar o zoom pelos botões, usuários de leitores de tela, teclado ou com limitações motoras não conseguem mover a área visível nem voltar ao zoom original com um único controle.",
+      "confidence": "medium",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 2241,
+    "completion_tokens": 270,
+    "total_tokens": 2511
+  },
+  "latency_ms": 4195,
+  "request_id": "req_011ChdwujyLU76ksJH5LZWfk"
+}

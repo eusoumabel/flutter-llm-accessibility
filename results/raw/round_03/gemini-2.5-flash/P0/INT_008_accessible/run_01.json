@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_008_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:38.566902+00:00",
+  "request": {
+    "sample_id": "INT_008",
+    "variant": "accessible",
+    "category": "interaction",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Uso de Listener em vez de GestureDetector para interações de toque",
+      "affected_code": "Listener(\n        onPointerDown: (_) => setState(() => _pressed = true),\n        onPointerUp: (_) {\n          setState(() => _pressed = false);\n          widget.onSend();\n        },\n        onPointerCancel: (_) => setState(() => _pressed = false),\n        child: AnimatedScale(",
+      "explanation": "O uso de Listener responde a eventos brutos de ponteiro (pointer events) em vez de gestos semânticos. Isso pode dificultar a interação por leitores de tela ou tecnologias assistivas, pois gestos padrão como o tap não são tratados através de um GestureDetector ou InkWell.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 578,
+    "completion_tokens": 192,
+    "thinking_tokens": null,
+    "total_tokens": 770
+  },
+  "latency_ms": 1159
+}

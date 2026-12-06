@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_029_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:43:23.804637+00:00",
+  "request": {
+    "sample_id": "SEM_029",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "InkWell(\n            onTap: () async {\n              await Clipboard.setData(ClipboardData(text: url));\n              if (context.mounted) {\n                ScaffoldMessenger.of(context).showSnackBar(\n                  const SnackBar(content: Text('Copied to Clipboard')),\n                );\n              }\n            },\n            child: const Padding(\n              padding: EdgeInsets.symmetric(horizontal: 8, vertical: 2),\n              child: Icon(Icons.content_copy, size: 16),\n            ),\n          )",
+      "explanation": "O componente InkWell interativo utiliza apenas um ícone sem rótulo acessível ou dica de ferramenta para comunicar sua funcionalidade de cópia aos leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1261,
+    "completion_tokens": 210,
+    "thinking_tokens": null,
+    "total_tokens": 1471
+  },
+  "latency_ms": 1701
+}

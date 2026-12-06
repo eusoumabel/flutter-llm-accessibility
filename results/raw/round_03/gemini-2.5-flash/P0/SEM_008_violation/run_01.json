@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_008_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:38.348959+00:00",
+  "request": {
+    "sample_id": "SEM_008",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de semântica de cabeçalho",
+      "affected_code": "Text(\n          'Recent orders',\n          style: Theme.of(context).textTheme.titleLarge,\n        )",
+      "explanation": "O texto que atua como título da seção não está marcado como cabeçalho de acessibilidade (semantic heading), o que dificulta a navegação por leitores de tela.",
+      "confidence": "medium",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 407,
+    "completion_tokens": 122,
+    "thinking_tokens": null,
+    "total_tokens": 529
+  },
+  "latency_ms": 931
+}

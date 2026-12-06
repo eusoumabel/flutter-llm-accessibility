@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_028_accessible",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:45:58.243414+00:00",
+  "request": {
+    "sample_id": "SEM_028",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Indicador de foco com baixo contraste",
+      "affected_code": "color: Colors.white.withValues(alpha: 0.5),",
+      "explanation": "O indicador de foco é uma borda branca com 50% de opacidade. Dependendo da imagem ou do fundo, ela pode ter contraste insuficiente (abaixo de 3:1), o que dificulta para usuários de teclado perceber qual elemento está focado. O fundo não aparece no código.",
+      "confidence": "low",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1479,
+    "completion_tokens": 179,
+    "total_tokens": 1658
+  },
+  "latency_ms": 3207,
+  "request_id": "req_011ChdwvH8KvcaKiLP8tKpWC"
+}

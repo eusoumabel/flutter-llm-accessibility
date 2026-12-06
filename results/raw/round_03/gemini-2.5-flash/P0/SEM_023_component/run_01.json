@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_023_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:54.266937+00:00",
+  "request": {
+    "sample_id": "SEM_023",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de rótulo semântico (label) no componente interativo",
+      "affected_code": "Semantics(\n      hint: 'Add to cart',\n      child: MouseRegion(\n        cursor: SystemMouseCursors.click,\n        child: GestureDetector(\n          onTap: onAddToCart,\n          child: Stack(\n            children: [\n              Column(\n                mainAxisAlignment: MainAxisAlignment.center,\n                crossAxisAlignment: CrossAxisAlignment.center,\n                children: [\n                  imageWidget,\n                  SizedBox(\n                    child: Column(\n                      mainAxisAlignment: MainAxisAlignment.start,\n                      crossAxisAlignment: CrossAxisAlignment.center,\n                      children: [\n                        const SizedBox(height: 23),\n                        SizedBox(\n                          width: imageWidth,\n                          child: Text(\n                            name,\n                            style: theme.textTheme.labelLarge,\n                            softWrap: true,\n                            textAlign: TextAlign.center,\n                          ),\n                        ),\n                        const SizedBox(height: 4),\n                        Text(\n                          '\\$$price',\n                          style: theme.textTheme.bodySmall,\n                        ),\n                      ],\n                    ),\n                  ),\n                ],\n              ),\n              const Padding(\n                padding: EdgeInsets.all(16),\n                child: Icon(Icons.add_shopping_cart),\n              ),\n            ],\n          ),\n        ),\n      },\n    )",
+      "explanation": "O widget Semantics está configurado apenas com a propriedade 'hint', mas não fornece um rótulo (label) principal informando o nome ou a ação principal do elemento interativo, o que é essencial para leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 729,
+    "completion_tokens": 401,
+    "thinking_tokens": null,
+    "total_tokens": 1130
+  },
+  "latency_ms": 1478
+}

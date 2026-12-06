@@ -14,7 +14,8 @@ complete by hand (ADR-R023):
 - contrast, keyboard, motion and text-scaling issues are ``out_of_scope``;
 - anything else is left with an empty ``method`` for manual classification.
 
-Rows whose method is ``manual`` are never overwritten, so the script can be run again
+Rows whose method starts with ``manual`` (``manual``, ``manual_generic``,
+``manual_out_of_scope``, written by apply_review.py) are never overwritten, so the script can be run again
 after new results arrive.
 """
 
@@ -164,7 +165,7 @@ def main():
     mapping = load_mapping()
     for key, occurrences in collect_types(args.round).items():
         existing = mapping.get(key)
-        if existing and existing["method"] == "manual":
+        if existing and existing["method"].startswith("manual"):
             existing["occurrences"] = str(occurrences)
             continue
         subcategory, category, method = classify(key[3], exact)

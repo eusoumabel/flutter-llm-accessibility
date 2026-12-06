@@ -34,8 +34,19 @@
     },
     "ground_truth": {
         "component": {
-            "has_violation": false,
-            "violations": []
+            "has_violation": true,
+            "violations": [
+                {
+                    "id": "SEM-04",
+                    "type": "missing_state",
+                    "description": "Violation confirmed in the ground-truth review (ADR-R025).",
+                    "confidence": "review",
+                    "review": {
+                        "date": "2026-12",
+                        "reviewer": "Mabel"
+                    }
+                }
+            ]
         }
     },
     "references": {

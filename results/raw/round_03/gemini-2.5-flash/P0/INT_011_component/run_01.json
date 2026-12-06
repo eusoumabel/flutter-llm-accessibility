@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_011_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:43:02.316785+00:00",
+  "request": {
+    "sample_id": "INT_011",
+    "variant": "component",
+    "category": "interaction",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Alvo de toque muito pequeno",
+      "affected_code": "return Container(\n      width: size,\n      height: size,",
+      "explanation": "O tamanho padrão fornecido para o componente é 18.0, e como o Container define a largura e a altura com base nessa propriedade, o alvo de toque resultante será menor do que o tamanho mínimo recomendado de 48x48 pixels para acessibilidade.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 569,
+    "completion_tokens": 126,
+    "thinking_tokens": null,
+    "total_tokens": 695
+  },
+  "latency_ms": 927
+}

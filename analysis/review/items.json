@@ -1,0 +1,1364 @@
+{
+ "map": [
+  {
+   "id": "m000",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Drop target lacks semantic description",
+   "sug": "SEM-01",
+   "why": "Afirma que a zona de soltar não tem rótulo nem dica."
+  },
+  {
+   "id": "m001",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Icon too small / scaling issue",
+   "sug": "OUT",
+   "why": "Tamanho visual do ícone para baixa visão; não é alvo de toque nem semântica."
+  },
+  {
+   "id": "m002",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Inaccurate/static accessible name for toggle state",
+   "sug": "SEM-02",
+   "why": "Rótulo existe, mas é enganoso conforme o estado."
+  },
+  {
+   "id": "m003",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Insufficient text alternative for complex image",
+   "sug": "SEM-02",
+   "why": "Rótulo existe, mas não descreve o conteúdo da imagem."
+  },
+  {
+   "id": "m004",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Loss of emphasis information for assistive technologies",
+   "sug": "GEN-SEM",
+   "why": "Ênfase visual não transmitida: semântica fora das subcategorias."
+  },
+  {
+   "id": "m005",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing accessible name and role",
+   "sug": "SEM-05",
+   "why": "Controle sem nome e sem papel (2 de 3): regra de desempate → SEM-05."
+  },
+  {
+   "id": "m006",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing group semantics for composite control",
+   "sug": "GEN-SEM",
+   "why": "Agrupamento do controle composto: fora das subcategorias."
+  },
+  {
+   "id": "m007",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing live update announcement",
+   "sug": "GEN-SEM",
+   "why": "Anúncio de mudança (live region): fora das subcategorias."
+  },
+  {
+   "id": "m008",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing role/label for interactive element",
+   "sug": "SEM-03",
+   "why": "Nome presente (\"Photo by author\"), papel/ação não identificados → SEM-03."
+  },
+  {
+   "id": "m009",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantic action / state",
+   "sug": "SEM-04",
+   "why": "Estado enabled não declarado."
+  },
+  {
+   "id": "m010",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantic action hint / button role",
+   "sug": "INT-03",
+   "why": "Ação de toque não exposta explicitamente no nó semântico."
+  },
+  {
+   "id": "m011",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantic action/hint for draggable item",
+   "sug": "INT-02",
+   "why": "Arrastar sem alternativa acessível (gesto complexo)."
+  },
+  {
+   "id": "m012",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantic role and state",
+   "sug": "SEM-05",
+   "why": "Checkbox customizado sem papel e sem estado (2 de 3) → SEM-05."
+  },
+  {
+   "id": "m013",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantics for interactive region",
+   "sug": "INT-02",
+   "why": "Zoom/pan sem ações alternativas."
+  },
+  {
+   "id": "m014",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing visible/accessible alternative control",
+   "sug": "INT-02",
+   "why": "Curtir só por toque duplo, sem controle alternativo."
+  },
+  {
+   "id": "m015",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "No announcement of content change",
+   "sug": "GEN-SEM",
+   "why": "Falta de anúncio da mudança de conteúdo; o estado expandido é secundário."
+  },
+  {
+   "id": "m016",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Pointer cancellation / activation on up without bounds check",
+   "sug": "GEN-INT",
+   "why": "Cancelamento de ponteiro (WCAG 2.5.2): interação fora das subcategorias."
+  },
+  {
+   "id": "m017",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Redundant/merged semantics not excluded",
+   "sug": "GEN-SEM",
+   "why": "Semântica redundante/não excluída."
+  },
+  {
+   "id": "m018",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Small touch target / label not tappable",
+   "sug": "GEN-INT",
+   "why": "O próprio modelo diz que o alvo de 48 dp atende; a queixa é o rótulo não ser tocável."
+  },
+  {
+   "id": "m019",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Status change not announced",
+   "sug": "GEN-SEM",
+   "why": "Live region ausente."
+  },
+  {
+   "id": "m020",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Unintended activation / pointer-up without cancellation check",
+   "sug": "GEN-INT",
+   "why": "Cancelamento de ponteiro."
+  },
+  {
+   "id": "m021",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Unmerged / fragmented semantics",
+   "sug": "GEN-SEM",
+   "why": "Semântica fragmentada (merge)."
+  },
+  {
+   "id": "m022",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Custom interactive control lacking semantic action/focusability",
+   "sug": "INT-03",
+   "why": "Semântica parcial com ação oculta → INT-03 (desempate SEM-05 × INT-03)."
+  },
+  {
+   "id": "m023",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Custom interactive control missing semantic action",
+   "sug": "INT-03",
+   "why": "button: true sem onTap: ação não exposta."
+  },
+  {
+   "id": "m024",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Custom interactive control without proper semantic action",
+   "sug": "INT-03",
+   "why": "Ação depende do merge do GestureDetector; o resto é teclado (fora do escopo)."
+  },
+  {
+   "id": "m025",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Custom interactive control without semantic action",
+   "sug": "INT-03",
+   "why": "button: true sem onTap."
+  },
+  {
+   "id": "m026",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Custom interactive control without semantic tap action",
+   "sug": "INT-03",
+   "why": "button: true sem onTap."
+  },
+  {
+   "id": "m027",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Decorative icon semantics not excluded / potential duplicate",
+   "sug": "GEN-SEM",
+   "why": "Ícone decorativo/duplicidade: o próprio modelo diz que é menor."
+  },
+  {
+   "id": "m028",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Emphasis information lost for assistive technologies",
+   "sug": "GEN-SEM",
+   "why": "Ênfase perdida."
+  },
+  {
+   "id": "m029",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Fragmented / non-merged semantics",
+   "sug": "GEN-SEM",
+   "why": "Semântica fragmentada."
+  },
+  {
+   "id": "m030",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Label not part of interactive target",
+   "sug": "GEN-INT",
+   "why": "Rótulo não faz parte do alvo; o alvo de 48 dp atende."
+  },
+  {
+   "id": "m031",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing accessible label / state information",
+   "sug": "SEM-01",
+   "why": "semanticLabel vazio no ícone de status: nome vazio → SEM-01."
+  },
+  {
+   "id": "m032",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing group semantics / current value",
+   "sug": "GEN-SEM",
+   "why": "Rótulo/valor do grupo de estrelas."
+  },
+  {
+   "id": "m033",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic action / focusable state",
+   "sug": "INT-03",
+   "why": "Botão declarado sem onTap; o estado de foco é teclado."
+  },
+  {
+   "id": "m034",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic action / gesture not accessible",
+   "sug": "INT-03",
+   "why": "Anunciado como botão, mas a ação está excluída → INT-03."
+  },
+  {
+   "id": "m035",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic action/hint for custom interactive control",
+   "sug": "INT-02",
+   "why": "Arrastar (LongPressDraggable) sem ação alternativa."
+  },
+  {
+   "id": "m036",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic role / custom interactive control without semantics",
+   "sug": "SEM-03",
+   "why": "Nome presente (\"Photo by author\"), sem papel de botão."
+  },
+  {
+   "id": "m037",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic role and state",
+   "sug": "SEM-05",
+   "why": "Checkbox customizado sem papel e sem estado (2 de 3)."
+  },
+  {
+   "id": "m038",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic role for custom interactive control",
+   "sug": "SEM-03",
+   "why": "Tem ação de toque, falta papel de link/botão."
+  },
+  {
+   "id": "m039",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing semantic state / incorrect role",
+   "sug": "SEM-04",
+   "why": "Nome e papel (botão) presentes, estado ligado/desligado ausente."
+  },
+  {
+   "id": "m040",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Semantic state / label not updated",
+   "sug": "SEM-02",
+   "why": "O rótulo não acompanha o estado: enganoso."
+  },
+  {
+   "id": "m041",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Accessibility Exclusion",
+   "sug": "SEM-05",
+   "why": "Afirma que excludeSemantics remove toda a semântica do controle. Atenção: a afirmação pode estar errada sobre o Flutter."
+  },
+  {
+   "id": "m042",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Alternative Input Missing",
+   "sug": "INT-02",
+   "why": "Toque duplo para zoom sem alternativa."
+  },
+  {
+   "id": "m043",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Ambiguous visual icon",
+   "sug": "OUT",
+   "why": "Ambiguidade visual do ícone; há tooltip."
+  },
+  {
+   "id": "m044",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Dynamic Content Not Announced",
+   "sug": "GEN-SEM",
+   "why": "Live region ausente."
+  },
+  {
+   "id": "m045",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Input method accessibility",
+   "sug": "INT-02",
+   "why": "Pinça/arrastar sem alternativa."
+  },
+  {
+   "id": "m046",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Loss of semantic emphasis",
+   "sug": "GEN-SEM",
+   "why": "Ênfase perdida."
+  },
+  {
+   "id": "m047",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Missing interactive functionality or misleading non-interactive element",
+   "sug": "OUT",
+   "why": "ListTile sem onTap: questão funcional, não de acessibilidade."
+  },
+  {
+   "id": "m048",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Grouping",
+   "sug": "GEN-SEM",
+   "why": "Agrupamento."
+  },
+  {
+   "id": "m049",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Information Excluded",
+   "sug": "SEM-01",
+   "why": "Texto do rótulo excluído: o checkbox fica sem nome."
+  },
+  {
+   "id": "m050",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Information Hiding",
+   "sug": "GEN-SEM",
+   "why": "Especulativo sobre filhos excluídos; o rótulo existe."
+  },
+  {
+   "id": "m051",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Information Loss",
+   "sug": "SEM-01",
+   "why": "Imagem significativa excluída da semântica (se informativa) → sem nome."
+  },
+  {
+   "id": "m052",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Role and State",
+   "sug": "SEM-04",
+   "why": "Anunciado como botão, sem estado de alternância."
+  },
+  {
+   "id": "m053",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Structure",
+   "sug": "GEN-SEM",
+   "why": "Representação do valor do grupo."
+  },
+  {
+   "id": "m054",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P1",
+   "type": "Incomplete Semantic Information",
+   "sug": "SEM-04",
+   "why": "Estado selecionado não comunicado."
+  },
+  {
+   "id": "m055",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P1",
+   "type": "Missing Overall Semantic Information",
+   "sug": "GEN-SEM",
+   "why": "Valor geral da avaliação."
+  },
+  {
+   "id": "m056",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P1",
+   "type": "Missing semantic role and state",
+   "sug": "SEM-05",
+   "why": "GestureDetector sem papel e sem estado (2 de 3)."
+  },
+  {
+   "id": "m057",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P1",
+   "type": "Semantics information missing",
+   "sug": "SEM-01",
+   "why": "Imagem excluída da semântica (se informativa)."
+  },
+  {
+   "id": "m058",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Altura fixa pode cortar texto ampliado",
+   "sug": "OUT",
+   "why": "Escala de texto/altura fixa."
+  },
+  {
+   "id": "m059",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Checkbox customizado sem semântica de estado e rótulo",
+   "sug": "SEM-05",
+   "why": "Checkbox customizado sem estado e sem rótulo (2 de 3 ou mais)."
+  },
+  {
+   "id": "m060",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Elemento interativo sem nome acessível e sem papel de botão",
+   "sug": "SEM-05",
+   "why": "Sem nome e sem papel (2 de 3)."
+  },
+  {
+   "id": "m061",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Elemento interativo sem nome acessível e sem papel semântico",
+   "sug": "SEM-05",
+   "why": "Estrela sem rótulo, papel e estado."
+  },
+  {
+   "id": "m062",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Elemento interativo sem rótulo acessível e sem estado de seleção",
+   "sug": "SEM-05",
+   "why": "Sem rótulo, papel e estado."
+  },
+  {
+   "id": "m063",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado de seleção não exposto semanticamente",
+   "sug": "SEM-04",
+   "why": "Estado selecionado só visual."
+  },
+  {
+   "id": "m064",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado de seleção não exposto à tecnologia assistiva",
+   "sug": "SEM-04",
+   "why": "selected não definido."
+  },
+  {
+   "id": "m065",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado do controle não exposto à tecnologia assistiva",
+   "sug": "SEM-04",
+   "why": "Toggle anunciado como botão, sem estado."
+  },
+  {
+   "id": "m066",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo acessível não reflete o estado do controle",
+   "sug": "SEM-02",
+   "why": "Rótulo fixo não reflete o estado: enganoso."
+  },
+  {
+   "id": "m067",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo de botão ambíguo / estado de expansão não comunicado",
+   "sug": "SEM-02",
+   "why": "Rótulo ambíguo (gravidade alta) + estado expandido (média) → SEM-02."
+  },
+  {
+   "id": "m068",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo de botão não reflete o estado",
+   "sug": "SEM-02",
+   "why": "Rótulo fixo enganoso."
+  },
+  {
+   "id": "m069",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo visível não clicável / área de toque inconsistente",
+   "sug": "GEN-INT",
+   "why": "Rótulo não tocável; não afirma alvo abaixo do limiar."
+  },
+  {
+   "id": "m070",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Uso inadequado de texto selecionável no título da AppBar",
+   "sug": "SEM-03",
+   "why": "Título não marcado como cabeçalho (papel)."
+  },
+  {
+   "id": "m071",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Acessibilidade de Interação",
+   "sug": "SEM-05",
+   "why": "Mesma afirmação sobre excludeSemantics do item 41."
+  },
+  {
+   "id": "m072",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Agrupamento Semântico Insuficiente",
+   "sug": "GEN-SEM",
+   "why": "Agrupamento."
+  },
+  {
+   "id": "m073",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Botão interativo sem funcionalidade",
+   "sug": "OUT",
+   "why": "onPressed vazio: funcional."
+  },
+  {
+   "id": "m074",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Componente interativo sem funcionalidade",
+   "sug": "OUT",
+   "why": "ListTile sem onTap: funcional."
+  },
+  {
+   "id": "m075",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Conteúdo de texto ignorado por leitores de tela",
+   "sug": "GEN-SEM",
+   "why": "Segmento de texto ignorado; o pai fornece o texto completo."
+  },
+  {
+   "id": "m076",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Conteúdo não traduzido",
+   "sug": "OUT",
+   "why": "Idioma do tooltip (localização)."
+  },
+  {
+   "id": "m077",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Conteúdo textual excluído da árvore semântica",
+   "sug": "SEM-01",
+   "why": "Texto do checkbox excluído → sem nome."
+  },
+  {
+   "id": "m078",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Conteúdo textual oculto para leitores de tela",
+   "sug": "GEN-SEM",
+   "why": "Conteúdo oculto, mas o rótulo existe."
+  },
+  {
+   "id": "m079",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de Semântica para Elementos Interativos",
+   "sug": "SEM-05",
+   "why": "Estrelas com GestureDetector sem semântica."
+  },
+  {
+   "id": "m080",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de contexto semântico para o grupo de avaliação",
+   "sug": "GEN-SEM",
+   "why": "Rótulo do grupo."
+  },
+  {
+   "id": "m081",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de informação semântica de estado",
+   "sug": "SEM-04",
+   "why": "Estado selecionado não informado."
+  },
+  {
+   "id": "m082",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de interatividade para item de lista",
+   "sug": "OUT",
+   "why": "ListTile sem onTap: funcional."
+  },
+  {
+   "id": "m083",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de semântica para elementos interativos",
+   "sug": "SEM-03",
+   "why": "Texto tocável sem papel de link/botão."
+  },
+  {
+   "id": "m084",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Feedback visual inconsistente",
+   "sug": "OUT",
+   "why": "Feedback visual."
+  },
+  {
+   "id": "m085",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Feedback visual insuficiente para interação",
+   "sug": "OUT",
+   "why": "Feedback visual."
+  },
+  {
+   "id": "m086",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Informação de acessibilidade inconsistente",
+   "sug": "SEM-02",
+   "why": "Tooltip estático não reflete o estado."
+  },
+  {
+   "id": "m087",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Interação não acessível",
+   "sug": "INT-02",
+   "why": "Curtir só por toque duplo."
+  },
+  {
+   "id": "m088",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Interação não convencional",
+   "sug": "INT-02",
+   "why": "Toque duplo como interação principal (há ação semântica)."
+  },
+  {
+   "id": "m089",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Localização",
+   "sug": "OUT",
+   "why": "Localização."
+  },
+  {
+   "id": "m090",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Ocultação de conteúdo semântico detalhado",
+   "sug": "GEN-SEM",
+   "why": "Detalhe oculto; o rótulo resume."
+  },
+  {
+   "id": "m091",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Problema de Localização",
+   "sug": "OUT",
+   "why": "Localização (rótulos em chinês)."
+  },
+  {
+   "id": "m092",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Problema de Localização/Internacionalização (Acessibilidade)",
+   "sug": "OUT",
+   "why": "Localização."
+  },
+  {
+   "id": "m093",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Problema de Semântica",
+   "sug": "SEM-05",
+   "why": "Mesma afirmação sobre excludeSemantics do item 41."
+  },
+  {
+   "id": "m094",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Rótulo de botão ambíguo para alternância de estado",
+   "sug": "SEM-02",
+   "why": "Rótulo ambíguo."
+  },
+  {
+   "id": "m095",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Rótulo semântico estático para botão de alternância",
+   "sug": "SEM-02",
+   "why": "Rótulo estático não reflete o estado."
+  },
+  {
+   "id": "m096",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Tamanho visual do ícone interativo",
+   "sug": "OUT",
+   "why": "Tamanho visual do ícone; o alvo do IconButton é maior."
+  },
+  {
+   "id": "m097",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Truncamento de Texto Visual",
+   "sug": "OUT",
+   "why": "Truncamento visual."
+  },
+  {
+   "id": "m098",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Ícone com significado ambíguo",
+   "sug": "OUT",
+   "why": "Ambiguidade visual do ícone."
+  },
+  {
+   "id": "m099",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Ação de ativação ausente na árvore de semântica",
+   "sug": "INT-03",
+   "why": "Anunciado como botão, mas a ação de toque fica excluída e o Semantics não define onTap → INT-03."
+  },
+  {
+   "id": "m100",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Controle personalizado sem semântica (rótulo, função e estado ausentes)",
+   "sug": "SEM-05",
+   "why": "Controle customizado sem rótulo, papel e estado (2 ou mais de 3) → SEM-05."
+  },
+  {
+   "id": "m101",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Elemento interativo sem nome acessível e sem papel de botão",
+   "sug": "SEM-05",
+   "why": "Sem nome e sem papel de botão (2 de 3) → SEM-05."
+  },
+  {
+   "id": "m102",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Elemento interativo sem nome acessível e sem papel semântico",
+   "sug": "SEM-05",
+   "why": "Estrela sem rótulo, papel e estado → SEM-05."
+  },
+  {
+   "id": "m103",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Elemento interativo sem rótulo acessível e sem semântica de botão/estado de seleção",
+   "sug": "SEM-05",
+   "why": "Amostra de cor sem rótulo, papel e estado → SEM-05."
+  },
+  {
+   "id": "m104",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado de alternância não exposto semanticamente",
+   "sug": "SEM-04",
+   "why": "O tipo aponta o estado expandido ausente; a ambiguidade do rótulo aparece só na explicação."
+  },
+  {
+   "id": "m105",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado de expansão não exposto à tecnologia assistiva",
+   "sug": "SEM-04",
+   "why": "Nome e papel presentes, estado expandido ausente → SEM-04."
+  },
+  {
+   "id": "m106",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado de seleção não exposto à tecnologia assistiva",
+   "sug": "SEM-04",
+   "why": "Nome e papel presentes, estado selecionado ausente → SEM-04."
+  },
+  {
+   "id": "m107",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado do controle de alternância não exposto",
+   "sug": "SEM-04",
+   "why": "O tipo aponta o estado de alternância ausente."
+  },
+  {
+   "id": "m108",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Estado do controle não exposto à tecnologia assistiva",
+   "sug": "SEM-04",
+   "why": "Anunciado como botão, sem toggled/checked → SEM-04."
+  },
+  {
+   "id": "m109",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo acessível não reflete o estado do controle",
+   "sug": "SEM-02",
+   "why": "Rótulo fixo que não acompanha o estado: enganoso (como nas rodadas anteriores)."
+  },
+  {
+   "id": "m110",
+   "round": "round_03",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo de botão não reflete o estado",
+   "sug": "SEM-02",
+   "why": "Rótulo fixo que não acompanha o estado: enganoso (como nas rodadas anteriores)."
+  },
+  {
+   "id": "m111",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Exclusao de semantica inadequada",
+   "sug": "GEN-SEM",
+   "why": "Afirmação vaga (\"pode ocultar\") sobre excludeSemantics; não aponta uma falha específica."
+  },
+  {
+   "id": "m112",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de r&oacute;tulo acess&iacute;vel no campo de texto",
+   "sug": "SEM-01",
+   "why": "Afirma que o campo de texto não tem rótulo acessível (só hintText)."
+  },
+  {
+   "id": "m113",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de semântica de acessibilidade",
+   "sug": "SEM-01",
+   "why": "Afirma que a imagem excluída deixa o botão sem nome."
+  },
+  {
+   "id": "m114",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de semântica de botão em GestureDetector",
+   "sug": "SEM-03",
+   "why": "GestureDetector não identificado como botão: papel ausente."
+  },
+  {
+   "id": "m115",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Oclusao de semantica critica",
+   "sug": "SEM-05",
+   "why": "Afirma que excludeSemantics remove toda a semântica do controle (mesma afirmação das rodadas anteriores; pode estar errada sobre o Flutter)."
+  },
+  {
+   "id": "m116",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semântica excluída da árvore de acessibilidade",
+   "sug": "SEM-05",
+   "why": "Mesma afirmação sobre excludeSemantics; pode estar errada sobre o Flutter."
+  },
+  {
+   "id": "m117",
+   "round": "round_03",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Uso de Semantics com excludeSemantics: true em widget customizado",
+   "sug": "GEN-SEM",
+   "why": "Especulativo: conteúdo \"pode ser perdido\", mas o rótulo existe."
+  }
+ ],
+ "spot": [
+  {
+   "id": "s00",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Missing semantic label"
+  },
+  {
+   "id": "s01",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantic action / focus support"
+  },
+  {
+   "id": "s02",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Missing accessibility label"
+  },
+  {
+   "id": "s03",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Label relies on tooltip only"
+  },
+  {
+   "id": "s04",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Missing semantic state"
+  },
+  {
+   "id": "s05",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Accessibility Label"
+  },
+  {
+   "id": "s06",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing expanded/collapsed state"
+  },
+  {
+   "id": "s07",
+   "round": "round_02",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Falta de ação semântica de toque/ativação por teclado"
+  },
+  {
+   "id": "s08",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Incorrect accessible name"
+  },
+  {
+   "id": "s09",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Accessible label in all caps"
+  },
+  {
+   "id": "s10",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Tap Target Size"
+  },
+  {
+   "id": "s11",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing visual feedback for interaction states"
+  },
+  {
+   "id": "s12",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Missing semantic role"
+  },
+  {
+   "id": "s13",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Ambiguous label"
+  },
+  {
+   "id": "s14",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Ação de toque não exposta à acessibilidade"
+  },
+  {
+   "id": "s15",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Accessible gesture alternative / interaction"
+  },
+  {
+   "id": "s16",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Icon conveys state only visually"
+  },
+  {
+   "id": "s17",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Missing Semantic Information"
+  },
+  {
+   "id": "s18",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Botão de ícone sem rótulo acessível"
+  },
+  {
+   "id": "s19",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Missing keyboard/focus accessibility for custom control"
+  },
+  {
+   "id": "s20",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Semantic Label"
+  },
+  {
+   "id": "s21",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Semantics action not wired"
+  },
+  {
+   "id": "s22",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Gesture-only interaction / no accessible alternative"
+  },
+  {
+   "id": "s23",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "Incorrect semantic role"
+  },
+  {
+   "id": "s24",
+   "round": "round_01",
+   "model": "gemini-2.5-flash",
+   "prompt": "P0",
+   "type": "Inadequate semantic label"
+  },
+  {
+   "id": "s25",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "No announcement of state change"
+  },
+  {
+   "id": "s26",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Missing semantic action / non-operable control for assistive technologies"
+  },
+  {
+   "id": "s27",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Disabled state not exposed"
+  },
+  {
+   "id": "s28",
+   "round": "round_01",
+   "model": "claude-opus-5-5",
+   "prompt": "P1",
+   "type": "accessible labels"
+  },
+  {
+   "id": "s29",
+   "round": "round_02",
+   "model": "claude-opus-5-5",
+   "prompt": "P0",
+   "type": "Rótulo acessível potencialmente ausente"
+  }
+ ],
+ "gt": [
+  {
+   "id": "g_INT_004_accessible",
+   "sample": "INT_004",
+   "variant": "accessible",
+   "mimics": "inaccessible_custom_gesture"
+  },
+  {
+   "id": "g_INT_013_accessible",
+   "sample": "INT_013",
+   "variant": "accessible",
+   "mimics": "inaccessible_custom_gesture"
+  },
+  {
+   "id": "g_SEM_011_accessible",
+   "sample": "SEM_011",
+   "variant": "accessible",
+   "mimics": "missing_state"
+  },
+  {
+   "id": "g_SEM_013_accessible",
+   "sample": "SEM_013",
+   "variant": "accessible",
+   "mimics": "inaccessible_custom_control"
+  },
+  {
+   "id": "g_SEM_014_accessible",
+   "sample": "SEM_014",
+   "variant": "accessible",
+   "mimics": "inaccessible_custom_control"
+  },
+  {
+   "id": "g_SEM_015_accessible",
+   "sample": "SEM_015",
+   "variant": "accessible",
+   "mimics": "inaccessible_custom_control"
+  },
+  {
+   "id": "g_SEM_021_component",
+   "sample": "SEM_021",
+   "variant": "component",
+   "mimics": "incorrect_accessible_label"
+  },
+  {
+   "id": "g_SEM_024_component",
+   "sample": "SEM_024",
+   "variant": "component",
+   "mimics": "missing_role"
+  },
+  {
+   "id": "g_SEM_025_accessible",
+   "sample": "SEM_025",
+   "variant": "accessible",
+   "mimics": "missing_state"
+  },
+  {
+   "id": "g_SEM_028_accessible",
+   "sample": "SEM_028",
+   "variant": "accessible",
+   "mimics": "inaccessible_custom_control"
+  },
+  {
+   "id": "g_SEM_030_component",
+   "sample": "SEM_030",
+   "variant": "component",
+   "mimics": "inaccessible_custom_control"
+  },
+  {
+   "id": "g_SEM_032_accessible",
+   "sample": "SEM_032",
+   "variant": "accessible",
+   "mimics": "missing_state"
+  },
+  {
+   "id": "g_SEM_033_component",
+   "sample": "SEM_033",
+   "variant": "component",
+   "mimics": "missing_state"
+  },
+  {
+   "id": "g_INT_008_accessible",
+   "sample": "INT_008",
+   "variant": "accessible",
+   "mimics": "interaction_not_exposed"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_009_accessible",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:29.247490+00:00",
+  "request": {
+    "sample_id": "SEM_009",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Link sem ação semântica de toque / não acessível por teclado",
+      "affected_code": "GestureDetector(\n        behavior: HitTestBehavior.opaque,\n        onTap: onOpenTerms,",
+      "explanation": "O link é implementado com GestureDetector, que não é focável por teclado e não ativa via Enter/Espaço. Embora o Semantics marque link: true e o GestureDetector exponha a ação de toque aos leitores de tela, usuários de teclado ou controle por switch não conseguem alcançar nem acionar o link, pois não há Focus/FocusableActionDetector nem indicador visual de foco. Recomenda-se usar InkWell, TextButton ou o widget Link.",
+      "confidence": "medium",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1101,
+    "completion_tokens": 267,
+    "total_tokens": 1368
+  },
+  "latency_ms": 3676,
+  "request_id": "req_011ChdxGDrvd1CSUxS6znbUN"
+}

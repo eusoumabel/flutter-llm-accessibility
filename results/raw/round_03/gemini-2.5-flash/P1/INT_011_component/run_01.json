@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_011_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:46:05.562319+00:00",
+  "request": {
+    "sample_id": "INT_011",
+    "variant": "component",
+    "category": "interaction",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Insufficient target size",
+      "affected_code": "Container(\n      width: size,\n      height: size,\n      decoration: BoxDecoration(\n        color: Theme.of(context).cardColor,\n        borderRadius: BorderRadius.circular(99999),\n        border: Border.all(\n          color: theme.primaryColor,\n          width: 1.0,\n          strokeAlign: BorderSide.strokeAlignInside,\n        ),\n      ),\n      child: Center(\n        child: IconButton(\n          icon: icon,\n          iconSize: size - 12.0,\n          onPressed: onPressed,\n          color: color ?? theme.primaryColor,\n          padding: EdgeInsets.zero,\n          tooltip: tooltip,\n          visualDensity: VisualDensity.compact,\n        ),\n      ),\n    )",
+      "explanation": "O componente interativo possui um tamanho padrão de 18.0 dp (com base na propriedade size), o que é inferior à área mínima recomendada para toque, dificultando a interação.",
+      "confidence": "high",
+      "severity": "low"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1130,
+    "completion_tokens": 265,
+    "thinking_tokens": null,
+    "total_tokens": 1395
+  },
+  "latency_ms": 1275
+}

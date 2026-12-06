@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_019_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:07.563417+00:00",
+  "request": {
+    "sample_id": "INT_019",
+    "variant": "component",
+    "category": "interaction",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Tamanho de alvo de toque insuficiente",
+      "affected_code": "IconButton(\n                    icon: const Icon(Icons.arrow_back, size: 18.0),\n                    tooltip: 'Previous',\n                    enableFeedback: true,\n                    onPressed: onBack,\n                  )",
+      "explanation": "O botão possui um ícone com tamanho de 18.0 pixels, o que resulta em um alvo de toque menor que o tamanho mínimo recomendado de 48x48 pixels para acessibilidade.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 673,
+    "completion_tokens": 147,
+    "thinking_tokens": null,
+    "total_tokens": 820
+  },
+  "latency_ms": 1099
+}

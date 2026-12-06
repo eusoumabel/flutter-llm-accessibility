@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_001_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:49:51.330568+00:00",
+  "request": {
+    "sample_id": "INT_001",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Área de toque insuficiente",
+      "affected_code": "SizedBox(\n      width: 20,\n      height: 20,\n      child: IconButton(",
+      "explanation": "O IconButton está restrito por um SizedBox de 20x20 pixels lógicos, abaixo do tamanho mínimo recomendado de 48x48 dp para alvos de toque. Isso dificulta a interação para usuários com limitações motoras ou de visão.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 988,
+    "completion_tokens": 173,
+    "total_tokens": 1161
+  },
+  "latency_ms": 2280,
+  "request_id": "req_011ChdxDXcw9n34kgKuTc4Pf"
+}

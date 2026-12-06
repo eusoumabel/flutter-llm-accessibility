@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_002_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:30.820023+00:00",
+  "request": {
+    "sample_id": "INT_002",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Alvo de toque insuficiente",
+      "affected_code": "IconButton(\n            icon: const Icon(Icons.close),\n            iconSize: 16,\n            padding: EdgeInsets.zero,\n            constraints: const BoxConstraints(),\n            style: const ButtonStyle(\n              tapTargetSize: MaterialTapTargetSize.shrinkWrap,\n            ),\n            tooltip: 'Remove filter $label',\n            onPressed: onRemove,\n          )",
+      "explanation": "O IconButton possui o tamanho do alvo de toque reduzido devido ao uso de padding zero, restrições vazias e MaterialTapTargetSize.shrinkWrap, ficando abaixo do tamanho mínimo recomendado de 48x48 pixels para acessibilidade.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 190,
+    "thinking_tokens": null,
+    "total_tokens": 702
+  },
+  "latency_ms": 985
+}

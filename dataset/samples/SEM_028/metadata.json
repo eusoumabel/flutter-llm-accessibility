@@ -39,8 +39,19 @@
     },
     "ground_truth": {
         "accessible": {
-            "has_violation": false,
-            "violations": []
+            "has_violation": true,
+            "violations": [
+                {
+                    "id": "SEM-02",
+                    "type": "incorrect_accessible_label",
+                    "description": "O botão de impressão digital expõe o rótulo genérico fixo 'Login', que não descreve a ação de entrar por biometria.",
+                    "confidence": "review",
+                    "review": {
+                        "date": "2026-12",
+                        "reviewer": "Mabel e J (consenso)"
+                    }
+                }
+            ]
         },
         "violation": {
             "has_violation": true,

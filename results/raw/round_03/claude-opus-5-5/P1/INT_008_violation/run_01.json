@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_008_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:42:29.726592+00:00",
+  "request": {
+    "sample_id": "INT_008",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Interaction not exposed",
+      "affected_code": "Semantics(\n      button: true,\n      label: 'Send message',\n      child: Listener(",
+      "explanation": "O componente usa Listener com eventos de ponteiro brutos (onPointerUp) para disparar widget.onSend, mas o Listener não expõe nenhuma ação de toque à árvore de semântica. O Semantics declara button: true e um rótulo, porém não define onTap. Assim, leitores de tela anunciam um botão que não pode ser ativado por toque duplo ou por ações de acessibilidade. Seria necessário fornecer onTap no Semantics ou usar GestureDetector/InkWell.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 2188,
+    "completion_tokens": 255,
+    "total_tokens": 2443
+  },
+  "latency_ms": 3696,
+  "request_id": "req_011ChdwesdnoEWf6XE3G7UBa"
+}

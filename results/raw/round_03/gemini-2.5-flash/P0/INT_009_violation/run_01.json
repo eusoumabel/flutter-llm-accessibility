@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_009_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:25.646881+00:00",
+  "request": {
+    "sample_id": "INT_009",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de contraste ou exclusão de conteúdo visual",
+      "affected_code": "child: GestureDetector(\n        excludeFromSemantics: true,\n        onTap: onPlay,\n        child: Stack(\n          alignment: Alignment.center,\n          children: [\n            Image(image: thumbnail, width: 320, height: 180, fit: BoxFit.cover),\n            const Icon(Icons.play_circle_fill, size: 64, color: Colors.white),\n          ],\n        ),\n      ),",
+      "explanation": "O uso da propriedade excludeFromSemantics com o valor true dentro do GestureDetector remove os elementos filhos da árvore de acessibilidade. Embora haja um widget Semantics envolvendo o GestureDetector, a exclusão da árvore semântica interna pode causar inconsistências em leitores de tela dependendo da plataforma ou da hierarquia de foco.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 488,
+    "completion_tokens": 228,
+    "thinking_tokens": null,
+    "total_tokens": 716
+  },
+  "latency_ms": 1242
+}

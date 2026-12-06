@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_009_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:18.164051+00:00",
+  "request": {
+    "sample_id": "SEM_009",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Elemento interativo sem papel semântico (link/botão)",
+      "affected_code": "GestureDetector(\n      behavior: HitTestBehavior.opaque,\n      onTap: onOpenTerms,",
+      "explanation": "O GestureDetector não expõe papel semântico de link ou botão para tecnologias assistivas. O leitor de tela anuncia apenas o texto 'Read the Terms of Service', sem indicar que é um elemento acionável. Além disso, o widget não é focalizável via teclado. Deve-se usar Semantics(link: true) ou um widget como TextButton/InkWell.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1082,
+    "completion_tokens": 231,
+    "total_tokens": 1313
+  },
+  "latency_ms": 3504,
+  "request_id": "req_011Chdx6a8oQgWecR1r6rWPB"
+}

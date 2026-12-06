@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_016_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:46:35.659209+00:00",
+  "request": {
+    "sample_id": "INT_016",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Oclusao de semantica critica",
+      "affected_code": "excludeSemantics: true,",
+      "explanation": "O uso de excludeSemantics: true no widget Semantics faz com que toda a arvore de acessibilidade do componente seja ignorada pelas tecnologias assistivas, impedindo que o usuario compreenda e interaja corretamente com o elemento.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 663,
+    "completion_tokens": 110,
+    "thinking_tokens": null,
+    "total_tokens": 773
+  },
+  "latency_ms": 1021
+}

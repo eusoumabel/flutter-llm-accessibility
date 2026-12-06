@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_028_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:33.388968+00:00",
+  "request": {
+    "sample_id": "SEM_028",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Inaccessible custom control",
+      "affected_code": "ExcludeSemantics(\n                child: Image(image: widget.thumb),\n              )",
+      "explanation": "O componente customizado utiliza ExcludeSemantics para remover a imagem da árvore de semântica, o que impede que leitores de tela transmitam corretamente o conteúdo visual do botão.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1269,
+    "completion_tokens": 110,
+    "thinking_tokens": null,
+    "total_tokens": 1379
+  },
+  "latency_ms": 835
+}

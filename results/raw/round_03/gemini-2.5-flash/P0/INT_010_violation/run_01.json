@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_010_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:04.734173+00:00",
+  "request": {
+    "sample_id": "INT_010",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Alvo de toque muito pequeno",
+      "affected_code": "IconButton(\n      icon: const Icon(Icons.login),\n      iconSize: 18,\n      padding: EdgeInsets.zero,\n      constraints: const BoxConstraints(),\n      style: const ButtonStyle(\n        tapTargetSize: MaterialTapTargetSize.shrinkWrap,\n      ),\n      onPressed: onLogin,\n      tooltip: 'Login',\n    )",
+      "explanation": "O IconButton foi configurado com tamanho de ícone reduzido (18), sem margens internas (padding zero), sem restrições mínimas de tamanho e com o tapTargetSize definido como shrinkWrap, resultando em uma área de toque muito menor do que o recomendado para acessibilidade.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 408,
+    "completion_tokens": 198,
+    "thinking_tokens": null,
+    "total_tokens": 606
+  },
+  "latency_ms": 1047
+}

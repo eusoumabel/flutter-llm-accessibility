@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_007_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:32.552482+00:00",
+  "request": {
+    "sample_id": "SEM_007",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "Semantics(\n      button: true,\n      child: GestureDetector(\n        onTap: onPressed,\n        child: Container(\n          constraints: const BoxConstraints(minHeight: 48, minWidth: 120),\n          alignment: Alignment.center,\n          padding: const EdgeInsets.symmetric(horizontal: 24),\n          decoration: BoxDecoration(\n            color: colors.primary,\n            borderRadius: BorderRadius.circular(24),\n          ),\n          child: Text('Continue', style: TextStyle(color: colors.onPrimary)),\n        ),\n      ),\n    )",
+      "explanation": "O componente customizado define um papel de botão através do widget Semantics, mas não expõe um rótulo acessível correspondente para comunicar seu propósito aos leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1031,
+    "completion_tokens": 221,
+    "thinking_tokens": null,
+    "total_tokens": 1252
+  },
+  "latency_ms": 1111
+}

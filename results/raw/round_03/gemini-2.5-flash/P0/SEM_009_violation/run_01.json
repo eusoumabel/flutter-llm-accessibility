@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_009_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:59.229062+00:00",
+  "request": {
+    "sample_id": "SEM_009",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de semântica de botão em GestureDetector",
+      "affected_code": "GestureDetector(\n      behavior: HitTestBehavior.opaque,\n      onTap: onOpenTerms,\n      child: Container(\n        constraints: const BoxConstraints(minHeight: 48),\n        alignment: Alignment.centerLeft,\n        child: Text(\n          'Read the Terms of Service',\n          style: TextStyle(\n            color: Theme.of(context).colorScheme.primary,\n            decoration: TextDecoration.underline,\n          ),\n        ),\n      ),\n    )",
+      "explanation": "O uso de GestureDetector puro para interações de toque sem o uso de Semantics ou um widget nativo como TextButton faz com que leitores de tela não identifiquem o elemento como um botão interativo.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 437,
+    "completion_tokens": 213,
+    "thinking_tokens": null,
+    "total_tokens": 650
+  },
+  "latency_ms": 1065
+}

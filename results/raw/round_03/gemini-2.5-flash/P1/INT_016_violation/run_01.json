@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_016_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:36.072838+00:00",
+  "request": {
+    "sample_id": "INT_016",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Semantics(excludeSemantics: true) drops the semantics of its descendants, including their labels and actions, and keeps only the properties declared on that Semantics widget.",
+      "affected_code": "excludeSemantics: true",
+      "explanation": "O uso de excludeSemantics: true no widget Semantics descarta as semânticas dos descendentes, mas as propriedades declaradas no widget Semantics continuam ativas. No entanto, o comportamento explícito padrão e as diretrizes apontam que descartar a árvore interna pode ocultar informações relevantes se não for tratado com cuidado, embora o rótulo e o estado expandido estejam explicitamente definidos.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1224,
+    "completion_tokens": 173,
+    "thinking_tokens": null,
+    "total_tokens": 1397
+  },
+  "latency_ms": 1105
+}

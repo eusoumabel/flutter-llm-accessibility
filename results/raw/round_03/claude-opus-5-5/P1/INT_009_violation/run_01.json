@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_009_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:09.891043+00:00",
+  "request": {
+    "sample_id": "INT_009",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Interaction not exposed",
+      "affected_code": "excludeFromSemantics: true,",
+      "explanation": "O GestureDetector usa excludeFromSemantics: true, o que remove a ação de toque da árvore de semântica. O Semantics pai declara button: true e um rótulo, mas não define onTap. Assim, o leitor de tela anuncia um botão que não pode ser ativado pelas tecnologias assistivas. A ação de reproduzir o vídeo fica inacessível.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 2080,
+    "completion_tokens": 190,
+    "total_tokens": 2270
+  },
+  "latency_ms": 2920,
+  "request_id": "req_011ChdxErKrJRziMcxrVGQRx"
+}

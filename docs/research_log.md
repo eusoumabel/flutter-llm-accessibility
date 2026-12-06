@@ -141,3 +141,30 @@ Completar o mapeamento manual, revisar os candidatos do ground truth e decidir a
 
 ### Próximo passo
 Fechar os prompts v3 com as pesquisadoras antes de qualquer execução.
+
+## 2026-12-03 (execução da rodada 3)
+
+### Decisão
+- Prompts v3 aprovados pelas pesquisadoras; ADR-R026 aceita.
+
+### Atividade
+Execução da rodada 3 (332 chamadas) e inclusão dos itens da rodada 3 na página de revisão (revisao-eusoumabel.web.app).
+
+## 2026-12-03 (revisão das pesquisadoras)
+
+### Atividade
+Mabel e J concluíram a revisão na página revisao-eusoumabel.web.app (118 tipos do mapeamento, 30 da amostra cega e 14 candidatas ao ground truth, divididos igualmente). As decisões foram exportadas para `analysis/review/decisions.json` e aplicadas com `scripts/apply_review.py`; as métricas das três rodadas foram recalculadas. Relatório: `analysis/review/review_report.md`.
+
+### Decisão
+- Mapeamento: 25 das 118 sugestões (21%) foram alteradas pelas pesquisadoras; todos os tipos estão classificados como `manual*`.
+- Amostra cega: as decisões que contrariam o texto do tipo (s14, s21, s23, s27) foram confirmadas como intencionais e mantidas.
+- Ground truth: violações acrescentadas nas variantes INT_004 accessible (INT-02), INT_013 accessible (INT-02), SEM_011 accessible (SEM-04), SEM_013 accessible (SEM-01), SEM_025 accessible (SEM-04), SEM_028 accessible (SEM-02) e SEM_033 component (SEM-04). Mantidas sem violação: SEM_014, SEM_015, SEM_021, SEM_024, SEM_030, SEM_032 e INT_008.
+- Decididas em conjunto (`analysis/review/resolutions.json`): SEM_024 e INT_008 ficam sem violação porque teclado, foco e switch estão fora do escopo da taxonomia; SEM_015 fica sem violação porque `entry.key` é regularizado; SEM_028 tem violação; SEM_013 mantém SEM-01.
+
+### Problema
+- Concordância entre o mapeamento automático e as pesquisadoras na amostra cega: 16/30 na subcategoria (53%, kappa de Cohen 0,46) e 25/30 na categoria (83%). O mapeamento por palavras-chave não é confiável no nível de subcategoria; com a revisão manual de todos os tipos, as medidas finais não dependem mais dele.
+- Quatro correções do ground truth (INT_004, SEM_011, SEM_025, SEM_033) não têm justificativa escrita; ficam com a descrição padrão da revisão.
+- Com as 7 violações novas, a revocação do P1 caiu (Claude: 0,95 → 0,84 na rodada 3; 0,93 → 0,82 na rodada 2) e a precisão de todas as configurações subiu.
+
+### Próximo passo
+Atualizar os slides com os números finais.
