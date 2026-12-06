@@ -30,8 +30,19 @@
     },
     "ground_truth": {
         "accessible": {
-            "has_violation": false,
-            "violations": []
+            "has_violation": true,
+            "violations": [
+                {
+                    "id": "INT-02",
+                    "type": "inaccessible_custom_gesture",
+                    "description": "Violation confirmed in the ground-truth review (ADR-R025).",
+                    "confidence": "review",
+                    "review": {
+                        "date": "2026-12",
+                        "reviewer": "Mabel"
+                    }
+                }
+            ]
         },
         "violation": {
             "has_violation": true,

@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_008_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:05.977755+00:00",
+  "request": {
+    "sample_id": "INT_008",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Uso de Listener em vez de GestureDetector para interações de toque",
+      "affected_code": "Listener(\n        onPointerDown: (_) => setState(() => _pressed = true),\n        onPointerUp: (_) {\n          setState(() => _pressed = false);\n          widget.onSend();\n        },\n        onPointerCancel: (_) => setState(() => _pressed = false),\n        child: AnimatedScale(\n          scale: _pressed ? 0.9 : 1.0,\n          duration: const Duration(milliseconds: 100),\n          child: Container(\n            width: 56,\n            height: 56,\n            decoration: const BoxDecoration(\n              color: Colors.blue,\n              shape: BoxShape.circle,\n            ),\n            child: const Icon(Icons.send, color: Colors.white),\n          ),\n        ),\n      )",
+      "explanation": "O componente utiliza o widget Listener para capturar eventos de ponteiro em vez de um GestureDetector ou um botão nativo. O Listener não lida adequadamente com gestos de acessibilidade, como o duplo toque ativado por leitores de tela (TalkBack/VoiceOver), o que impede que usuários de tecnologias assistivas consigam acionar a ação de envio.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 568,
+    "completion_tokens": 314,
+    "thinking_tokens": null,
+    "total_tokens": 882
+  },
+  "latency_ms": 1404
+}

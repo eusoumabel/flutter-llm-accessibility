@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_014_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:24.403373+00:00",
+  "request": {
+    "sample_id": "SEM_014",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Controle personalizado sem semântica (rótulo, função e estado ausentes)",
+      "affected_code": "GestureDetector(\n          behavior: HitTestBehavior.opaque,\n          onTap: () => onChanged(!accepted),",
+      "explanation": "A caixa de seleção é construída com GestureDetector e Container, sem Semantics que informe a função de checkbox, o estado marcado/desmarcado (checked) ou um rótulo. Além disso, o texto descritivo está envolvido em ExcludeSemantics, de modo que leitores de tela não anunciam nenhuma informação sobre o controle. O usuário encontra apenas um elemento tocável sem nome nem estado, e não consegue saber que se trata de aceitar os termos nem se o item está marcado.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1250,
+    "completion_tokens": 290,
+    "total_tokens": 1540
+  },
+  "latency_ms": 3736,
+  "request_id": "req_011ChdwoKegowR5d6uWBX7uM"
+}

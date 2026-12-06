@@ -448,7 +448,7 @@ Data:
 
 ## ADR-R026 — Rodada 3: prompts v3
 
-Status: Proposto
+Status: Aceito
 
 Contexto:
 A análise das rodadas 1 e 2 mostrou três fontes de falso positivo que o prompt pode atacar: a confiança informada pelo Gemini não separa acertos de erros (quase sempre `high`, inclusive em código correto); o pedido de resposta em português levou o Gemini a apontar textos em inglês do componente como problema de localização; e parte das afirmações em código correto interpreta errado o comportamento padrão dos widgets (por exemplo, `excludeSemantics`). Além disso, a resposta única da rodada 2 era só uma instrução, verificada depois por `predicted_count`. Uma primeira execução da rodada 3, que voltava a pedir todas as violações, foi interrompida e descartada antes da análise.

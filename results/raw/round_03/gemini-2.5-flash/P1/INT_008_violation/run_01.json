@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_008_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:45.184246+00:00",
+  "request": {
+    "sample_id": "INT_008",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Inaccessible custom control",
+      "affected_code": "Semantics(\n      button: true,\n      label: 'Send message',\n      child: Listener(\n        onPointerDown: (_) => setState(() => _pressed = true),\n        onPointerUp: (_) {\n          setState(() => _pressed = false);\n          widget.onSend();\n        },\n        onPointerCancel: (_) => setState(() => _pressed = false),\n        child: AnimatedScale(\n          scale: _pressed ? 0.9 : 1.0,\n          duration: const Duration(milliseconds: 100),\n          child: Container(\n            width: 56,\n            height: 56,\n            decoration: const BoxDecoration(\n              color: Colors.blue,\n              shape: BoxShape.circle,\n            ),\n            child: const Icon(Icons.send, color: Colors.white),\n          ),\n        ),\n      ),\n    )",
+      "explanation": "O componente customizado utiliza um Listener para gerenciar a interatividade, mas não expõe a ação de clique (tap action) necessária para que tecnologias assistivas possam acioná-lo corretamente.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1129,
+    "completion_tokens": 294,
+    "thinking_tokens": null,
+    "total_tokens": 1423
+  },
+  "latency_ms": 1271
+}

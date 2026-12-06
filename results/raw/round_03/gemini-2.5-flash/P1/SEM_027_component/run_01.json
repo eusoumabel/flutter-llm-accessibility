@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_027_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:42:48.801064+00:00",
+  "request": {
+    "sample_id": "SEM_027",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "IconButton(\n        icon: useMaterial3\n            ? const Icon(Icons.filter_2)\n            : const Icon(Icons.filter_3),\n        onPressed: handleMaterialVersionChange,\n      )",
+      "explanation": "O widget IconButton utiliza o Tooltip como widget pai, o que faz com que a mensagem do Tooltip fique em um nó separado na árvore de acessibilidade, deixando o botão em si sem um rótulo acessível.",
+      "confidence": "medium",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1021,
+    "completion_tokens": 145,
+    "thinking_tokens": null,
+    "total_tokens": 1166
+  },
+  "latency_ms": 940
+}

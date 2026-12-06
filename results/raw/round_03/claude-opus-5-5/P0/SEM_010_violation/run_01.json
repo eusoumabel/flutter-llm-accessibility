@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_010_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:47.821807+00:00",
+  "request": {
+    "sample_id": "SEM_010",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Estado do controle não exposto à tecnologia assistiva",
+      "affected_code": "Semantics(\n      button: true,\n      label: 'Dark mode',",
+      "explanation": "O componente funciona como um interruptor (toggle), mas o Semantics o declara apenas como botão, sem as propriedades toggled ou checked. Leitores de tela anunciam 'Dark mode, botão' sem informar se o modo escuro está ativado ou desativado. O estado só é comunicado visualmente pela cor e pela posição do indicador. Deveria usar toggled: isOn ou um widget Switch nativo.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1286,
+    "completion_tokens": 230,
+    "total_tokens": 1516
+  },
+  "latency_ms": 3204,
+  "request_id": "req_011Chdx4MftittLJJ32obHVb"
+}

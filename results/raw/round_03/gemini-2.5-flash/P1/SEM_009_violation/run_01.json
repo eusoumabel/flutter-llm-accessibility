@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_009_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:43:03.430846+00:00",
+  "request": {
+    "sample_id": "SEM_009",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing semantic role",
+      "affected_code": "GestureDetector(\n      behavior: HitTestBehavior.opaque,\n      onTap: onOpenTerms,\n      child: Container(\n        constraints: const BoxConstraints(minHeight: 48),\n        alignment: Alignment.centerLeft,\n        child: Text(\n          'Read the Terms of Service',\n          style: TextStyle(\n            color: Theme.of(context).colorScheme.primary,\n            decoration: TextDecoration.underline,\n          ),\n        ),\n      ),\n    )",
+      "explanation": "O componente usa um GestureDetector customizado para interatividade, mas não expõe um papel semântico de botão para tecnologias assistivas.",
+      "confidence": "medium",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 998,
+    "completion_tokens": 189,
+    "thinking_tokens": null,
+    "total_tokens": 1187
+  },
+  "latency_ms": 1113
+}

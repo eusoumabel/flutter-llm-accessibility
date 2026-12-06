@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_014_accessible",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:03.610263+00:00",
+  "request": {
+    "sample_id": "SEM_014",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Rótulo de texto não ativa o controle",
+      "affected_code": "const Expanded(\n          child: ExcludeSemantics(\n            child: Text('I accept the terms and conditions'),\n          ),\n        ),",
+      "explanation": "O texto visível 'I accept the terms and conditions' não é clicável: apenas a área de 48x48 do checkbox responde ao toque. Usuários com deficiência motora ou baixa visão que tocam no rótulo esperam alternar a caixa de seleção, como em um CheckboxListTile. O alvo de interação fica menor do que o rótulo visual sugere.",
+      "confidence": "high",
+      "severity": "low"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1294,
+    "completion_tokens": 232,
+    "total_tokens": 1526
+  },
+  "latency_ms": 2986,
+  "request_id": "req_011Chdwmr2z1T4N1iwVaJPwy"
+}

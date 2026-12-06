@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_009_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:04.881414+00:00",
+  "request": {
+    "sample_id": "INT_009",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Elemento interativo sem ação semântica de toque",
+      "affected_code": "excludeFromSemantics: true,",
+      "explanation": "O GestureDetector usa excludeFromSemantics: true, por isso o onTap não é exposto à árvore de semântica. O Semantics externo declara button: true e um rótulo, mas não define onTap. Leitores de tela anunciam o elemento como botão, porém o gesto de ativação (por exemplo, toque duplo no TalkBack ou VoiceOver) não dispara onPlay. Usuários de tecnologia assistiva não conseguem reproduzir o vídeo.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1127,
+    "completion_tokens": 416,
+    "total_tokens": 1543
+  },
+  "latency_ms": 5019,
+  "request_id": "req_011Chdx5UwjWg1qLv7dVfycm"
+}

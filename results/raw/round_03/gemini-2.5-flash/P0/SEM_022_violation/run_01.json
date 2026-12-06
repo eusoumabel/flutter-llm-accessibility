@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_022_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:04.440466+00:00",
+  "request": {
+    "sample_id": "SEM_022",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Imagem informativa sem rótulo de acessibilidade",
+      "affected_code": "Image(\n              image: asset,\n              width: 64,\n              height: 64,\n              excludeFromSemantics: true,\n            )",
+      "explanation": "A imagem possui a propriedade excludeFromSemantics definida como true, o que a oculta dos leitores de tela. Caso a imagem seja informativa e transmita conteúdo relevante para o entendimento do cabeçalho, ela deveria possuir uma descrição textual para usuários com deficiência visual.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 529,
+    "completion_tokens": 151,
+    "thinking_tokens": null,
+    "total_tokens": 680
+  },
+  "latency_ms": 1232
+}

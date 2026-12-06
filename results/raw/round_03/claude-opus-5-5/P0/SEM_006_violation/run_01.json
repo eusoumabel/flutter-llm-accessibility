@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_006_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:49:47.296825+00:00",
+  "request": {
+    "sample_id": "SEM_006",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Rótulo acessível incorreto",
+      "affected_code": "IconButton(\n          icon: const Icon(Icons.chevron_right),\n          tooltip: 'Previous image',\n          onPressed: onNext,\n        )",
+      "explanation": "O botão que avança para a próxima imagem usa o tooltip 'Previous image', que também serve como rótulo semântico. Leitores de tela anunciarão os dois botões com o mesmo nome, \"imagem anterior\". Assim, o usuário não consegue distinguir os controles e recebe uma descrição errada da ação do botão de avançar.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1098,
+    "completion_tokens": 228,
+    "total_tokens": 1326
+  },
+  "latency_ms": 3032,
+  "request_id": "req_011ChdxDBANkd6UomCeVeNzb"
+}

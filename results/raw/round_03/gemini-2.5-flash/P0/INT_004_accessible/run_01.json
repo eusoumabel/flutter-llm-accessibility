@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_004_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:42:04.235667+00:00",
+  "request": {
+    "sample_id": "INT_004",
+    "variant": "accessible",
+    "category": "interaction",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "GestureDetector sem acessibilidade adequada",
+      "affected_code": "GestureDetector(\n            onDoubleTap: onToggleLike,\n            child: Image(\n              image: photo,\n              semanticLabel: 'Photo by $author',\n              fit: BoxFit.cover,\n            ),\n          )",
+      "explanation": "O GestureDetector utiliza apenas onDoubleTap para uma ação interativa importante sem fornecer um rótulo ou dicas de acessibilidade padrão equivalentes para leitores de tela em elementos interativos tradicionais, tornando a ação de curtir por toque duplo difícil de descobrir para usuários de tecnologias assistivas.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 549,
+    "completion_tokens": 164,
+    "thinking_tokens": null,
+    "total_tokens": 713
+  },
+  "latency_ms": 1369
+}

@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_012_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:37.101475+00:00",
+  "request": {
+    "sample_id": "SEM_012",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing semantic state",
+      "affected_code": "Semantics(\n          button: true,\n          child: GestureDetector(",
+      "explanation": "O componente expansível possui a propriedade button definida como verdadeira, mas o estado de expansao nao e exposto através da semântica.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1150,
+    "completion_tokens": 97,
+    "thinking_tokens": null,
+    "total_tokens": 1247
+  },
+  "latency_ms": 1431
+}

@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_007_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:43.677463+00:00",
+  "request": {
+    "sample_id": "SEM_007",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Elemento interativo sem papel semântico de botão",
+      "affected_code": "return GestureDetector(\n      onTap: onPressed,",
+      "explanation": "O GestureDetector torna o Container clicável, mas não expõe aos leitores de tela o papel de botão nem o estado habilitado. O TalkBack/VoiceOver anuncia apenas o texto 'Continue', sem indicar que é um controle acionável. Além disso, o componente não recebe foco nem pode ser ativado via teclado. Recomenda-se usar um ElevatedButton/FilledButton ou envolver o widget em Semantics(button: true, ...) com suporte a foco (por exemplo, InkWell ou FocusableActionDetector).",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1111,
+    "completion_tokens": 269,
+    "total_tokens": 1380
+  },
+  "latency_ms": 3632,
+  "request_id": "req_011Chdx427uvQ4Dfqe3d2C44"
+}

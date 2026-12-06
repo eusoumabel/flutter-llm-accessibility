@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_003_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:56.125926+00:00",
+  "request": {
+    "sample_id": "INT_003",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Área de toque insuficiente",
+      "affected_code": "child: const SizedBox(\n                width: 20,\n                height: 20,",
+      "explanation": "O botão de remover anexo tem área de toque de apenas 20x20 dp, bem abaixo do mínimo recomendado de 48x48 dp. Isso dificulta a ativação por usuários com limitações motoras ou baixa precisão de toque, além de aumentar o risco de toques acidentais.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1277,
+    "completion_tokens": 178,
+    "total_tokens": 1455
+  },
+  "latency_ms": 2591,
+  "request_id": "req_011ChdwqkBsa7n5GxmTPZL7W"
+}

@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_031_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:45:28.393682+00:00",
+  "request": {
+    "sample_id": "SEM_031",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de r&oacute;tulo acess&iacute;vel no campo de texto",
+      "affected_code": "TextFormField(\n      controller: widget.controller,\n      enabled: widget.enabled,\n      textInputAction: widget.textInputAction,\n      validator: widget.validator,\n      obscureText: _obscureText,\n      enableSuggestions: enableSuggestions,\n      autocorrect: autocorrect,\n      autofillHints: widget.autofillHints,\n      autovalidateMode: AutovalidateMode.onUserInteraction,\n      onFieldSubmitted: widget.onFieldSubmitted,\n      decoration: InputDecoration(\n        contentPadding: const EdgeInsets.symmetric(\n          horizontal: 16.0,\n          vertical: 8.0,\n        ),\n        filled: true,\n        hintText: widget.hintText,\n        hintMaxLines: 2,\n        border: OutlineInputBorder(\n          borderRadius: BorderRadius.circular(30.0),\n          borderSide: const BorderSide(color: Colors.transparent, width: 5.0),\n        ),\n        suffixIcon: widget.type == TextFieldTypes.PASSWORD\n            ? IconButton(\n                tooltip: 'Show Password',\n                splashRadius: 10.0,\n                onPressed: () => setState(() {\n                  _obscureText = !_obscureText;\n                }),\n                icon: _obscureText\n                    ? const Icon(Icons.visibility_off, size: 18.0)\n                    : const Icon(Icons.visibility, size: 18.0),\n              )\n            : null,\n        errorMaxLines: 2,\n      ),\n    )",
+      "explanation": "O componente utiliza apenas o hintText no InputDecoration, que n&atilde;o substitui adequadamente um r&oacute;tulo (label) acess&iacute;vel para leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 928,
+    "completion_tokens": 466,
+    "thinking_tokens": null,
+    "total_tokens": 1394
+  },
+  "latency_ms": 1576
+}

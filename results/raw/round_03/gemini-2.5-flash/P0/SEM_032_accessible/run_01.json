@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_032_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:46:12.127521+00:00",
+  "request": {
+    "sample_id": "SEM_032",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de rótulo ou descrição acessível em elementos interativos",
+      "affected_code": "IconButton(\n            icon: const Icon(Icons.radio_button_unchecked),\n            isSelected:\n                colorSelected.color == ColorSeed.values[i].color &&\n                colorSelectionMethod == ColorSelectionMethod.colorSelectionMethod,\n            selectedIcon: const Icon(Icons.circle),\n            color: ColorSeed.values[i].color,\n            onPressed: () {\n              handleColorSelect(i);\n            },\n            tooltip: ColorSeed.values[i].label,\n          )",
+      "explanation": "O uso da propriedade tooltip fornece alguma informação, mas leitores de tela em plataformas móveis podem não ler o tooltip adequadamente sem uma propriedade semanticLabel explícita ou alternative de acessibilidade em alguns contextos.",
+      "confidence": "low",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 707,
+    "completion_tokens": 217,
+    "thinking_tokens": null,
+    "total_tokens": 924
+  },
+  "latency_ms": 1158
+}

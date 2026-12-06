@@ -29,8 +29,19 @@
     },
     "ground_truth": {
         "accessible": {
-            "has_violation": false,
-            "violations": []
+            "has_violation": true,
+            "violations": [
+                {
+                    "id": "SEM-01",
+                    "type": "missing_accessible_label",
+                    "description": "As estrelas são botões separados; o conjunto precisa ser um único objeto com rótulo próprio que explicite a função de avaliação de 5 estrelas.",
+                    "confidence": "review",
+                    "review": {
+                        "date": "2026-12",
+                        "reviewer": "Mabel e J (consenso)"
+                    }
+                }
+            ]
         },
         "violation": {
             "has_violation": true,

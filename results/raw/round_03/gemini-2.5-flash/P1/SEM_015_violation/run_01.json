@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_015_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:49:11.130279+00:00",
+  "request": {
+    "sample_id": "SEM_015",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "GestureDetector(\n            behavior: HitTestBehavior.opaque,\n            onTap: () => onSelected(entry.key),\n            child: SizedBox(\n              width: 48,\n              height: 48,\n              child: Center(\n                child: Container(\n                  width: 32,\n                  height: 32,\n                  decoration: BoxDecoration(\n                    color: entry.value,\n                    shape: BoxShape.circle,\n                    border: Border.all(\n                      color: entry.key == selectedColor\n                          ? Colors.black\n                          : Colors.transparent,\n                      width: 3,\n                    ),\n                  ),\n                ),\n              ),\n            ),\n          )",
+      "explanation": "O componente interativo GestureDetector envolve apenas formas visuais sem expor um rótulo acessível que comunique o nome ou a cor correspondente para leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1115,
+    "completion_tokens": 246,
+    "thinking_tokens": null,
+    "total_tokens": 1361
+  },
+  "latency_ms": 1165
+}

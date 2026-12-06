@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_025_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:49:12.167645+00:00",
+  "request": {
+    "sample_id": "SEM_025",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Contraste insuficiente",
+      "affected_code": "final unselectedCategoryTextStyle = selectedCategoryTextStyle.copyWith(        color: shrineBrown900.withValues(alpha: 0.6));",
+      "explanation": "O uso de uma opacidade de 0.6 em uma cor escura sobre um fundo potencialmente claro pode reduzir o contraste abaixo do limite recomendado pelas diretrizes de acessibilidade, dificultando a leitura para usuários com baixa visão.",
+      "confidence": "medium",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1031,
+    "completion_tokens": 132,
+    "thinking_tokens": null,
+    "total_tokens": 1163
+  },
+  "latency_ms": 1036
+}

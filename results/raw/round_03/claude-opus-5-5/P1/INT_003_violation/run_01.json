@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_003_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:33.480653+00:00",
+  "request": {
+    "sample_id": "INT_003",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Insufficient target size",
+      "affected_code": "const SizedBox(\n                width: 20,\n                height: 20,",
+      "explanation": "O botão de remover anexo possui área de toque de apenas 20x20 dp, abaixo do mínimo recomendado de 48x48 dp, dificultando a interação. O InkWell não aplica preenchimento automático de área de toque.",
+      "confidence": "high",
+      "severity": "low"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 2230,
+    "completion_tokens": 150,
+    "total_tokens": 2380
+  },
+  "latency_ms": 2598,
+  "request_id": "req_011Chdx3LyhtU9Goj3iRspbC"
+}

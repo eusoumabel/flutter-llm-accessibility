@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_017_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:43.096566+00:00",
+  "request": {
+    "sample_id": "INT_017",
+    "variant": "component",
+    "category": "interaction",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Uso incorreto de Semantics com excludeSemantics",
+      "affected_code": "Semantics(\n        label: tooltip,\n        button: true,\n        excludeSemantics: true,\n        child: Tooltip(\n          message: tooltip,\n          child: InkWell(\n            customBorder: const CircleBorder(),\n            onTap: onTap,\n            child: child,\n          ),\n        ),\n      )",
+      "explanation": "O uso de excludeSemantics: true dentro do widget Semantics faz com que todas as informações semânticas dos descendentes (incluindo o Tooltip e o InkWell) sejam ignoradas e substituídas apenas pelo rótulo fornecido. Isso pode ocultar a semântica interativa correta do botão para leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 584,
+    "completion_tokens": 207,
+    "thinking_tokens": null,
+    "total_tokens": 791
+  },
+  "latency_ms": 1471
+}

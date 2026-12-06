@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_004_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:12.307832+00:00",
+  "request": {
+    "sample_id": "INT_004",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de semântica de ação ou controle interativo em GestureDetector",
+      "affected_code": "GestureDetector(\n          onDoubleTap: onToggleLike,\n          child: Image(\n            image: photo,\n            semanticLabel: 'Photo by $author',\n            fit: BoxFit.cover,\n          ),\n        )",
+      "explanation": "O GestureDetector utiliza o evento onDoubleTap sem fornecer propriedades semânticas adicionais como button ou properties de acessibilidade que informem aos leitores de tela que o elemento é interativo e qual ação ele executa.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 494,
+    "completion_tokens": 158,
+    "thinking_tokens": null,
+    "total_tokens": 652
+  },
+  "latency_ms": 1096
+}

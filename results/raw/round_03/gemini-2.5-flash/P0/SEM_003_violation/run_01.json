@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_003_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:46:43.364705+00:00",
+  "request": {
+    "sample_id": "SEM_003",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Icone com rotulo semantico vazio",
+      "affected_code": "Icon(\n          delivered ? Icons.check_circle : Icons.schedule,\n          color: delivered ? Colors.green : Colors.orange,\n          semanticLabel: '',\n        )",
+      "explanation": "O uso de uma string vazia no parametro semanticLabel faz com que o leitor de tela ignore o icone, o que pode ocultar informacoes visuais importantes sobre o status do pedido para usuarios com deficiencia visual.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 422,
+    "completion_tokens": 127,
+    "thinking_tokens": null,
+    "total_tokens": 549
+  },
+  "latency_ms": 1671
+}

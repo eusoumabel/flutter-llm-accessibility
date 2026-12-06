@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_003_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:49:34.714033+00:00",
+  "request": {
+    "sample_id": "INT_003",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Insufficient target size",
+      "affected_code": "child: const SizedBox(\n                width: 20,\n                height: 20,\n                child: Center(\n                  child: CircleAvatar(\n                    radius: 10,\n                    child: Icon(Icons.close, size: 14),\n                  ),\n                ),\n              ),",
+      "explanation": "O alvo interativo possui uma área de toque menor do que o recomendado de 48x48 dp, dificultando a interação.",
+      "confidence": "high",
+      "severity": "low"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1155,
+    "completion_tokens": 149,
+    "thinking_tokens": null,
+    "total_tokens": 1304
+  },
+  "latency_ms": 1138
+}

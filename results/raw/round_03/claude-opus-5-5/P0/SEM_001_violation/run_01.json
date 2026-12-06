@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_001_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:41.387842+00:00",
+  "request": {
+    "sample_id": "SEM_001",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Botão de ícone sem rótulo acessível",
+      "affected_code": "IconButton(\n      icon: Icon(isFavorite ? Icons.favorite : Icons.favorite_border),\n      onPressed: onPressed,\n    )",
+      "explanation": "O IconButton não possui tooltip nem semanticLabel no Icon, portanto leitores de tela anunciarão apenas \"botão\" sem descrever sua função (favoritar/desfavoritar) nem o estado atual (favoritado ou não). Usuários com deficiência visual não conseguem entender a finalidade do controle.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 994,
+    "completion_tokens": 227,
+    "total_tokens": 1221
+  },
+  "latency_ms": 3038,
+  "request_id": "req_011ChdxMax5buzs2jG4TteBm"
+}

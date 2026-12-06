@@ -1,0 +1,1370 @@
+{
+ "g_INT_004_accessible": {
+  "part": "mabel",
+  "at": "02/12/2026, 23:22:07",
+  "by": "mabel",
+  "sub": "INT-02",
+  "choice": "FIX",
+  "kind": "gt"
+ },
+ "g_INT_008_accessible": {
+  "kind": "gt",
+  "choice": "DISCUSS",
+  "part": "joao",
+  "note": "acesso por teclado ou foco ou switch?",
+  "sub": "",
+  "by": "joao",
+  "at": "03/12/2026, 11:59:34"
+ },
+ "g_INT_013_accessible": {
+  "by": "joao",
+  "kind": "gt",
+  "at": "03/12/2026, 11:54:57",
+  "note": "só botões de aumentar e diminuir não bastam se há outras funções só possíveis de realizar por gestos complexos",
+  "sub": "INT-02",
+  "part": "joao",
+  "choice": "FIX"
+ },
+ "g_SEM_011_accessible": {
+  "kind": "gt",
+  "sub": "SEM-04",
+  "at": "02/12/2026, 23:22:25",
+  "by": "mabel",
+  "choice": "FIX",
+  "part": "mabel"
+ },
+ "g_SEM_013_accessible": {
+  "kind": "gt",
+  "sub": "SEM-01",
+  "at": "03/12/2026, 11:51:53",
+  "choice": "FIX",
+  "by": "joao",
+  "part": "joao",
+  "note": "os botões separados precisam ser juntos em um objeto só com seu próprio label para explicitar sua funÇão de 5-star rating"
+ },
+ "g_SEM_014_accessible": {
+  "kind": "gt",
+  "choice": "KEEP",
+  "part": "mabel",
+  "sub": "",
+  "by": "mabel",
+  "at": "02/12/2026, 23:23:06"
+ },
+ "g_SEM_015_accessible": {
+  "at": "03/12/2026, 11:52:30",
+  "by": "joao",
+  "kind": "gt",
+  "choice": "DISCUSS",
+  "note": "não sei se é selecionável por acesso de switch, ou se esse entry.key é regularizado",
+  "part": "joao",
+  "sub": ""
+ },
+ "g_SEM_021_component": {
+  "by": "mabel",
+  "sub": "",
+  "at": "02/12/2026, 23:24:17",
+  "part": "mabel",
+  "kind": "gt",
+  "choice": "KEEP"
+ },
+ "g_SEM_024_component": {
+  "kind": "gt",
+  "choice": "FIX",
+  "part": "joao",
+  "note": "seleção por foco e teclado",
+  "sub": "INT-03",
+  "at": "03/12/2026, 11:55:23",
+  "by": "joao"
+ },
+ "g_SEM_025_accessible": {
+  "by": "mabel",
+  "sub": "SEM-04",
+  "at": "02/12/2026, 23:24:27",
+  "kind": "gt",
+  "choice": "FIX",
+  "part": "mabel"
+ },
+ "g_SEM_028_accessible": {
+  "part": "joao",
+  "note": "botão genérico mas com texto \"login\" fixo nele?",
+  "choice": "DISCUSS",
+  "at": "03/12/2026, 12:00:07",
+  "sub": "",
+  "kind": "gt",
+  "by": "joao"
+ },
+ "g_SEM_030_component": {
+  "choice": "KEEP",
+  "sub": "",
+  "part": "mabel",
+  "kind": "gt",
+  "at": "02/12/2026, 23:25:37",
+  "by": "mabel"
+ },
+ "g_SEM_032_accessible": {
+  "choice": "KEEP",
+  "by": "joao",
+  "at": "03/12/2026, 12:01:39",
+  "kind": "gt",
+  "sub": "",
+  "part": "joao"
+ },
+ "g_SEM_033_component": {
+  "part": "mabel",
+  "sub": "SEM-04",
+  "kind": "gt",
+  "at": "02/12/2026, 23:26:11",
+  "by": "mabel",
+  "choice": "FIX"
+ },
+ "m000": {
+  "part": "mabel",
+  "note": "",
+  "choice": "OUT",
+  "at": "03/12/2026, 11:07:25",
+  "kind": "map",
+  "by": "mabel",
+  "rev": "2"
+ },
+ "m001": {
+  "rev": "2",
+  "by": "joao",
+  "at": "03/12/2026, 11:07:15",
+  "note": "",
+  "part": "joao",
+  "kind": "map",
+  "choice": "OUT"
+ },
+ "m002": {
+  "rev": "2",
+  "kind": "map",
+  "at": "03/12/2026, 11:07:47",
+  "by": "mabel",
+  "note": "",
+  "choice": "SEM-04",
+  "part": "mabel"
+ },
+ "m003": {
+  "by": "joao",
+  "rev": "2",
+  "at": "03/12/2026, 11:16:03",
+  "kind": "map",
+  "choice": "SEM-02",
+  "note": "",
+  "part": "joao"
+ },
+ "m004": {
+  "part": "mabel",
+  "note": "",
+  "by": "mabel",
+  "at": "03/12/2026, 11:07:58",
+  "kind": "map",
+  "rev": "2",
+  "choice": "GEN-SEM"
+ },
+ "m005": {
+  "part": "joao",
+  "note": "",
+  "rev": "2",
+  "kind": "map",
+  "by": "joao",
+  "choice": "SEM-05",
+  "at": "03/12/2026, 11:16:45"
+ },
+ "m006": {
+  "at": "03/12/2026, 11:08:19",
+  "note": "",
+  "by": "mabel",
+  "part": "mabel",
+  "rev": "2",
+  "choice": "GEN-SEM",
+  "kind": "map"
+ },
+ "m007": {
+  "kind": "map",
+  "part": "joao",
+  "by": "joao",
+  "choice": "SEM-04",
+  "note": "",
+  "at": "03/12/2026, 12:03:04",
+  "rev": "2"
+ },
+ "m008": {
+  "rev": "2",
+  "note": "",
+  "by": "mabel",
+  "part": "mabel",
+  "at": "03/12/2026, 11:08:31",
+  "choice": "SEM-03",
+  "kind": "map"
+ },
+ "m009": {
+  "rev": "2",
+  "at": "03/12/2026, 12:04:01",
+  "kind": "map",
+  "by": "joao",
+  "choice": "INT-03",
+  "note": "",
+  "part": "joao"
+ },
+ "m010": {
+  "at": "03/12/2026, 11:08:57",
+  "rev": "2",
+  "by": "mabel",
+  "kind": "map",
+  "choice": "INT-01",
+  "note": "",
+  "part": "mabel"
+ },
+ "m011": {
+  "kind": "map",
+  "part": "joao",
+  "choice": "INT-03",
+  "note": "",
+  "at": "03/12/2026, 11:17:49",
+  "rev": "2",
+  "by": "joao"
+ },
+ "m012": {
+  "part": "mabel",
+  "note": "",
+  "rev": "2",
+  "kind": "map",
+  "choice": "SEM-05",
+  "by": "mabel",
+  "at": "03/12/2026, 11:09:18"
+ },
+ "m013": {
+  "part": "joao",
+  "rev": "2",
+  "note": "",
+  "choice": "SEM-04",
+  "at": "03/12/2026, 11:18:59",
+  "kind": "map",
+  "by": "joao"
+ },
+ "m014": {
+  "choice": "INT-02",
+  "part": "mabel",
+  "note": "",
+  "rev": "2",
+  "kind": "map",
+  "at": "03/12/2026, 11:09:34",
+  "by": "mabel"
+ },
+ "m015": {
+  "by": "joao",
+  "rev": "2",
+  "at": "03/12/2026, 12:04:37",
+  "kind": "map",
+  "choice": "SEM-04",
+  "note": "",
+  "part": "joao"
+ },
+ "m016": {
+  "by": "mabel",
+  "at": "03/12/2026, 11:09:43",
+  "kind": "map",
+  "rev": "2",
+  "note": "",
+  "choice": "GEN-INT",
+  "part": "mabel"
+ },
+ "m017": {
+  "part": "joao",
+  "note": "",
+  "rev": "2",
+  "kind": "map",
+  "choice": "GEN-SEM",
+  "at": "03/12/2026, 11:19:11",
+  "by": "joao"
+ },
+ "m018": {
+  "at": "03/12/2026, 11:10:21",
+  "by": "mabel",
+  "kind": "map",
+  "note": "",
+  "choice": "GEN-INT",
+  "part": "mabel",
+  "rev": "2"
+ },
+ "m019": {
+  "choice": "SEM-04",
+  "rev": "2",
+  "part": "joao",
+  "note": "",
+  "kind": "map",
+  "by": "joao",
+  "at": "03/12/2026, 12:04:55"
+ },
+ "m020": {
+  "note": "",
+  "part": "mabel",
+  "by": "mabel",
+  "at": "03/12/2026, 11:10:42",
+  "choice": "GEN-INT",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m021": {
+  "kind": "map",
+  "rev": "2",
+  "by": "joao",
+  "part": "joao",
+  "choice": "GEN-SEM",
+  "at": "03/12/2026, 11:19:27",
+  "note": ""
+ },
+ "m022": {
+  "at": "03/12/2026, 11:10:52",
+  "by": "mabel",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "part": "mabel",
+  "choice": "INT-03"
+ },
+ "m023": {
+  "part": "joao",
+  "note": "",
+  "choice": "INT-03",
+  "at": "03/12/2026, 11:20:05",
+  "by": "joao",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m024": {
+  "at": "03/12/2026, 11:10:56",
+  "by": "mabel",
+  "kind": "map",
+  "rev": "2",
+  "note": "",
+  "part": "mabel",
+  "choice": "INT-03"
+ },
+ "m025": {
+  "at": "03/12/2026, 11:20:18",
+  "rev": "2",
+  "by": "joao",
+  "note": "",
+  "part": "joao",
+  "choice": "INT-03",
+  "kind": "map"
+ },
+ "m026": {
+  "part": "mabel",
+  "rev": "2",
+  "note": "",
+  "choice": "INT-03",
+  "kind": "map",
+  "at": "03/12/2026, 11:11:04",
+  "by": "mabel"
+ },
+ "m027": {
+  "kind": "map",
+  "choice": "GEN-SEM",
+  "part": "joao",
+  "by": "joao",
+  "at": "03/12/2026, 11:20:53",
+  "note": "",
+  "rev": "2"
+ },
+ "m028": {
+  "by": "mabel",
+  "rev": "2",
+  "at": "03/12/2026, 11:13:27",
+  "choice": "GEN-SEM",
+  "note": "",
+  "part": "mabel",
+  "kind": "map"
+ },
+ "m029": {
+  "kind": "map",
+  "choice": "GEN-SEM",
+  "at": "03/12/2026, 10:38:09",
+  "by": "joao",
+  "part": "joao"
+ },
+ "m030": {
+  "by": "mabel",
+  "kind": "map",
+  "at": "03/12/2026, 11:12:08",
+  "choice": "GEN-INT",
+  "note": "",
+  "part": "mabel",
+  "rev": "2"
+ },
+ "m031": {
+  "rev": "2",
+  "by": "joao",
+  "at": "03/12/2026, 11:22:16",
+  "kind": "map",
+  "choice": "SEM-01",
+  "note": "",
+  "part": "joao"
+ },
+ "m032": {
+  "note": "",
+  "part": "mabel",
+  "at": "03/12/2026, 11:12:44",
+  "by": "mabel",
+  "rev": "2",
+  "choice": "SEM-02",
+  "kind": "map"
+ },
+ "m033": {
+  "note": "",
+  "at": "03/12/2026, 11:21:38",
+  "part": "joao",
+  "by": "joao",
+  "rev": "2",
+  "choice": "INT-03",
+  "kind": "map"
+ },
+ "m034": {
+  "by": "mabel",
+  "note": "",
+  "at": "03/12/2026, 11:12:56",
+  "part": "mabel",
+  "choice": "INT-03",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m035": {
+  "part": "joao",
+  "rev": "2",
+  "note": "",
+  "kind": "map",
+  "choice": "INT-03",
+  "by": "joao",
+  "at": "03/12/2026, 11:24:42"
+ },
+ "m036": {
+  "at": "03/12/2026, 11:13:13",
+  "note": "",
+  "by": "mabel",
+  "part": "mabel",
+  "rev": "2",
+  "kind": "map",
+  "choice": "SEM-03"
+ },
+ "m037": {
+  "part": "joao",
+  "by": "joao",
+  "at": "03/12/2026, 10:40:20",
+  "choice": "SEM-05",
+  "kind": "map"
+ },
+ "m038": {
+  "rev": "2",
+  "kind": "map",
+  "at": "03/12/2026, 11:13:37",
+  "by": "mabel",
+  "note": "",
+  "choice": "SEM-03",
+  "part": "mabel"
+ },
+ "m039": {
+  "part": "joao",
+  "rev": "2",
+  "note": "",
+  "kind": "map",
+  "by": "joao",
+  "at": "03/12/2026, 11:24:00",
+  "choice": "SEM-04"
+ },
+ "m040": {
+  "kind": "map",
+  "by": "mabel",
+  "part": "mabel",
+  "choice": "SEM-04",
+  "note": "",
+  "at": "03/12/2026, 11:13:56",
+  "rev": "2"
+ },
+ "m041": {
+  "by": "joao",
+  "at": "03/12/2026, 10:41:54",
+  "kind": "map",
+  "choice": "SEM-05",
+  "part": "joao"
+ },
+ "m042": {
+  "rev": "2",
+  "by": "mabel",
+  "at": "03/12/2026, 11:14:00",
+  "kind": "map",
+  "choice": "INT-02",
+  "note": "",
+  "part": "mabel"
+ },
+ "m043": {
+  "part": "joao",
+  "rev": "2",
+  "note": "",
+  "kind": "map",
+  "choice": "OUT",
+  "by": "joao",
+  "at": "03/12/2026, 11:22:41"
+ },
+ "m044": {
+  "rev": "2",
+  "part": "mabel",
+  "note": "",
+  "at": "03/12/2026, 11:14:40",
+  "kind": "map",
+  "by": "mabel",
+  "choice": "GEN-SEM"
+ },
+ "m045": {
+  "by": "joao",
+  "note": "",
+  "at": "03/12/2026, 11:22:53",
+  "choice": "INT-02",
+  "part": "joao",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m046": {
+  "rev": "2",
+  "at": "03/12/2026, 11:14:43",
+  "note": "",
+  "part": "mabel",
+  "by": "mabel",
+  "kind": "map",
+  "choice": "GEN-SEM"
+ },
+ "m047": {
+  "at": "03/12/2026, 11:09:10",
+  "rev": "2",
+  "by": "joao",
+  "note": "",
+  "part": "joao",
+  "kind": "map",
+  "choice": "SEM-02"
+ },
+ "m048": {
+  "part": "mabel",
+  "choice": "GEN-SEM",
+  "note": "",
+  "by": "mabel",
+  "kind": "map",
+  "at": "03/12/2026, 11:14:51",
+  "rev": "2"
+ },
+ "m049": {
+  "at": "03/12/2026, 10:42:38",
+  "choice": "SEM-01",
+  "kind": "map",
+  "by": "joao",
+  "part": "joao"
+ },
+ "m050": {
+  "part": "mabel",
+  "note": "",
+  "choice": "GEN-SEM",
+  "by": "mabel",
+  "kind": "map",
+  "at": "03/12/2026, 11:14:59",
+  "rev": "2"
+ },
+ "m051": {
+  "at": "03/12/2026, 10:43:43",
+  "by": "joao",
+  "choice": "SEM-01",
+  "kind": "map",
+  "part": "joao"
+ },
+ "m052": {
+  "kind": "map",
+  "choice": "SEM-04",
+  "rev": "2",
+  "part": "mabel",
+  "by": "mabel",
+  "note": "",
+  "at": "03/12/2026, 11:15:05"
+ },
+ "m053": {
+  "by": "joao",
+  "at": "03/12/2026, 11:27:52",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "choice": "SEM-05",
+  "part": "joao"
+ },
+ "m054": {
+  "note": "",
+  "by": "mabel",
+  "at": "03/12/2026, 11:15:17",
+  "part": "mabel",
+  "rev": "2",
+  "kind": "map",
+  "choice": "SEM-04"
+ },
+ "m055": {
+  "at": "03/12/2026, 11:28:02",
+  "rev": "2",
+  "choice": "SEM-05",
+  "by": "joao",
+  "note": "",
+  "part": "joao",
+  "kind": "map"
+ },
+ "m056": {
+  "choice": "SEM-05",
+  "kind": "map",
+  "part": "mabel",
+  "note": "",
+  "by": "mabel",
+  "at": "03/12/2026, 11:16:21",
+  "rev": "2"
+ },
+ "m057": {
+  "choice": "SEM-01",
+  "at": "03/12/2026, 11:23:10",
+  "by": "joao",
+  "kind": "map",
+  "rev": "2",
+  "note": "",
+  "part": "joao"
+ },
+ "m058": {
+  "rev": "2",
+  "at": "03/12/2026, 11:16:47",
+  "by": "mabel",
+  "note": "",
+  "part": "mabel",
+  "kind": "map",
+  "choice": "INT-01"
+ },
+ "m059": {
+  "part": "joao",
+  "at": "03/12/2026, 10:44:09",
+  "choice": "SEM-05",
+  "by": "joao",
+  "kind": "map"
+ },
+ "m060": {
+  "rev": "2",
+  "at": "03/12/2026, 11:16:52",
+  "by": "mabel",
+  "note": "",
+  "choice": "SEM-05",
+  "part": "mabel",
+  "kind": "map"
+ },
+ "m061": {
+  "choice": "SEM-05",
+  "kind": "map",
+  "part": "joao",
+  "by": "joao",
+  "note": "",
+  "at": "03/12/2026, 11:25:27",
+  "rev": "2"
+ },
+ "m062": {
+  "rev": "2",
+  "choice": "SEM-05",
+  "at": "03/12/2026, 11:17:00",
+  "note": "",
+  "by": "mabel",
+  "part": "mabel",
+  "kind": "map"
+ },
+ "m063": {
+  "kind": "map",
+  "choice": "SEM-04",
+  "rev": "2",
+  "part": "joao",
+  "by": "joao",
+  "at": "03/12/2026, 11:28:43",
+  "note": ""
+ },
+ "m064": {
+  "rev": "2",
+  "by": "mabel",
+  "at": "03/12/2026, 11:17:29",
+  "kind": "map",
+  "choice": "SEM-04",
+  "note": "",
+  "part": "mabel"
+ },
+ "m065": {
+  "part": "joao",
+  "note": "",
+  "by": "joao",
+  "choice": "SEM-04",
+  "at": "03/12/2026, 11:29:52",
+  "kind": "map",
+  "rev": "2"
+ },
+ "m066": {
+  "rev": "2",
+  "at": "03/12/2026, 11:17:35",
+  "choice": "SEM-02",
+  "by": "mabel",
+  "kind": "map",
+  "note": "",
+  "part": "mabel"
+ },
+ "m067": {
+  "at": "03/12/2026, 11:30:24",
+  "by": "joao",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "part": "joao",
+  "choice": "SEM-02"
+ },
+ "m068": {
+  "part": "mabel",
+  "rev": "2",
+  "note": "",
+  "kind": "map",
+  "at": "03/12/2026, 11:17:38",
+  "by": "mabel",
+  "choice": "SEM-02"
+ },
+ "m069": {
+  "choice": "INT-01",
+  "rev": "2",
+  "note": "",
+  "by": "joao",
+  "part": "joao",
+  "at": "03/12/2026, 11:12:48",
+  "kind": "map"
+ },
+ "m070": {
+  "by": "mabel",
+  "rev": "2",
+  "at": "03/12/2026, 11:17:40",
+  "note": "",
+  "part": "mabel",
+  "kind": "map",
+  "choice": "SEM-03"
+ },
+ "m071": {
+  "kind": "map",
+  "rev": "2",
+  "at": "03/12/2026, 11:30:33",
+  "choice": "SEM-05",
+  "part": "joao",
+  "by": "joao",
+  "note": ""
+ },
+ "m072": {
+  "choice": "OUT",
+  "at": "03/12/2026, 11:18:04",
+  "kind": "map",
+  "by": "mabel",
+  "note": "",
+  "rev": "2",
+  "part": "mabel"
+ },
+ "m073": {
+  "kind": "map",
+  "rev": "2",
+  "choice": "OUT",
+  "part": "joao",
+  "at": "03/12/2026, 11:30:55",
+  "note": "",
+  "by": "joao"
+ },
+ "m074": {
+  "part": "mabel",
+  "rev": "2",
+  "note": "",
+  "kind": "map",
+  "by": "mabel",
+  "at": "03/12/2026, 11:18:08",
+  "choice": "OUT"
+ },
+ "m075": {
+  "rev": "2",
+  "kind": "map",
+  "choice": "GEN-SEM",
+  "by": "joao",
+  "at": "03/12/2026, 11:31:24",
+  "note": "",
+  "part": "joao"
+ },
+ "m076": {
+  "choice": "OUT",
+  "rev": "2",
+  "at": "03/12/2026, 11:18:17",
+  "by": "mabel",
+  "kind": "map",
+  "note": "",
+  "part": "mabel"
+ },
+ "m077": {
+  "rev": "2",
+  "by": "joao",
+  "kind": "map",
+  "at": "03/12/2026, 11:31:48",
+  "choice": "SEM-01",
+  "note": "",
+  "part": "joao"
+ },
+ "m078": {
+  "part": "mabel",
+  "note": "",
+  "rev": "2",
+  "kind": "map",
+  "at": "03/12/2026, 11:18:26",
+  "by": "mabel",
+  "choice": "SEM-04"
+ },
+ "m079": {
+  "choice": "SEM-05",
+  "kind": "map",
+  "part": "joao",
+  "at": "03/12/2026, 11:33:49",
+  "note": "",
+  "by": "joao",
+  "rev": "2"
+ },
+ "m080": {
+  "at": "03/12/2026, 11:18:32",
+  "choice": "OUT",
+  "by": "mabel",
+  "kind": "map",
+  "rev": "2",
+  "note": "",
+  "part": "mabel"
+ },
+ "m081": {
+  "by": "joao",
+  "at": "03/12/2026, 10:44:17",
+  "kind": "map",
+  "part": "joao",
+  "choice": "SEM-04"
+ },
+ "m082": {
+  "rev": "2",
+  "choice": "OUT",
+  "note": "",
+  "at": "03/12/2026, 11:18:35",
+  "part": "mabel",
+  "by": "mabel",
+  "kind": "map"
+ },
+ "m083": {
+  "part": "joao",
+  "at": "03/12/2026, 10:45:49",
+  "kind": "map",
+  "by": "joao",
+  "choice": "SEM-03"
+ },
+ "m084": {
+  "note": "",
+  "part": "mabel",
+  "at": "03/12/2026, 11:18:40",
+  "by": "mabel",
+  "choice": "OUT",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m085": {
+  "choice": "GEN-INT",
+  "at": "03/12/2026, 11:34:15",
+  "by": "joao",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "part": "joao"
+ },
+ "m086": {
+  "kind": "map",
+  "part": "mabel",
+  "note": "",
+  "at": "03/12/2026, 11:18:44",
+  "choice": "SEM-02",
+  "rev": "2",
+  "by": "mabel"
+ },
+ "m087": {
+  "by": "joao",
+  "choice": "INT-02",
+  "at": "03/12/2026, 11:36:40",
+  "kind": "map",
+  "note": "",
+  "part": "joao",
+  "rev": "2"
+ },
+ "m088": {
+  "rev": "2",
+  "by": "mabel",
+  "at": "03/12/2026, 11:18:48",
+  "note": "",
+  "part": "mabel",
+  "kind": "map",
+  "choice": "INT-02"
+ },
+ "m089": {
+  "kind": "map",
+  "rev": "2",
+  "choice": "OUT",
+  "by": "joao",
+  "at": "03/12/2026, 11:36:47",
+  "part": "joao",
+  "note": ""
+ },
+ "m090": {
+  "by": "mabel",
+  "note": "",
+  "at": "03/12/2026, 11:19:10",
+  "part": "mabel",
+  "choice": "INT-03",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m091": {
+  "choice": "OUT",
+  "part": "joao",
+  "kind": "map",
+  "at": "03/12/2026, 10:45:56",
+  "by": "joao"
+ },
+ "m092": {
+  "kind": "map",
+  "part": "mabel",
+  "by": "mabel",
+  "note": "",
+  "at": "03/12/2026, 11:19:31",
+  "choice": "OUT",
+  "rev": "2"
+ },
+ "m093": {
+  "choice": "SEM-05",
+  "kind": "map",
+  "at": "03/12/2026, 10:47:03",
+  "by": "joao",
+  "part": "joao"
+ },
+ "m094": {
+  "by": "mabel",
+  "note": "",
+  "part": "mabel",
+  "at": "03/12/2026, 11:19:36",
+  "choice": "SEM-02",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m095": {
+  "part": "joao",
+  "choice": "SEM-02",
+  "by": "joao",
+  "kind": "map",
+  "at": "03/12/2026, 10:47:19"
+ },
+ "m096": {
+  "part": "mabel",
+  "note": "",
+  "by": "mabel",
+  "at": "03/12/2026, 11:19:46",
+  "kind": "map",
+  "rev": "2",
+  "choice": "INT-01"
+ },
+ "m097": {
+  "by": "joao",
+  "at": "03/12/2026, 11:36:52",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "choice": "OUT",
+  "part": "joao"
+ },
+ "m098": {
+  "at": "03/12/2026, 11:19:50",
+  "by": "mabel",
+  "choice": "OUT",
+  "kind": "map",
+  "rev": "2",
+  "note": "",
+  "part": "mabel"
+ },
+ "m099": {
+  "choice": "INT-03",
+  "by": "joao",
+  "at": "03/12/2026, 11:37:24",
+  "kind": "map",
+  "note": "",
+  "part": "joao",
+  "rev": "2"
+ },
+ "m100": {
+  "choice": "SEM-05",
+  "kind": "map",
+  "part": "mabel",
+  "note": "",
+  "by": "mabel",
+  "rev": "2",
+  "at": "03/12/2026, 13:16:20"
+ },
+ "m101": {
+  "part": "joao",
+  "note": "",
+  "at": "03/12/2026, 11:37:46",
+  "kind": "map",
+  "rev": "2",
+  "by": "joao",
+  "choice": "SEM-05"
+ },
+ "m102": {
+  "rev": "2",
+  "at": "03/12/2026, 13:16:43",
+  "by": "mabel",
+  "note": "",
+  "part": "mabel",
+  "kind": "map",
+  "choice": "SEM-03"
+ },
+ "m103": {
+  "choice": "SEM-05",
+  "kind": "map",
+  "rev": "2",
+  "at": "03/12/2026, 11:38:04",
+  "by": "joao",
+  "part": "joao",
+  "note": ""
+ },
+ "m104": {
+  "part": "mabel",
+  "rev": "2",
+  "note": "",
+  "at": "03/12/2026, 13:16:52",
+  "kind": "map",
+  "by": "mabel",
+  "choice": "SEM-04"
+ },
+ "m105": {
+  "kind": "map",
+  "rev": "2",
+  "choice": "SEM-04",
+  "part": "joao",
+  "by": "joao",
+  "note": "",
+  "at": "03/12/2026, 11:38:26"
+ },
+ "m106": {
+  "kind": "map",
+  "rev": "2",
+  "part": "mabel",
+  "choice": "SEM-04",
+  "by": "mabel",
+  "note": "",
+  "at": "03/12/2026, 13:17:01"
+ },
+ "m107": {
+  "by": "joao",
+  "note": "",
+  "at": "03/12/2026, 11:39:58",
+  "part": "joao",
+  "rev": "2",
+  "choice": "SEM-04",
+  "kind": "map"
+ },
+ "m108": {
+  "part": "mabel",
+  "note": "",
+  "choice": "SEM-04",
+  "by": "mabel",
+  "at": "03/12/2026, 13:17:08",
+  "rev": "2",
+  "kind": "map"
+ },
+ "m109": {
+  "at": "03/12/2026, 11:40:18",
+  "by": "joao",
+  "choice": "SEM-02",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "part": "joao"
+ },
+ "m110": {
+  "rev": "2",
+  "at": "03/12/2026, 13:17:17",
+  "note": "",
+  "by": "mabel",
+  "part": "mabel",
+  "choice": "SEM-02",
+  "kind": "map"
+ },
+ "m111": {
+  "part": "joao",
+  "note": "",
+  "by": "joao",
+  "choice": "GEN-SEM",
+  "at": "03/12/2026, 11:41:07",
+  "kind": "map",
+  "rev": "2"
+ },
+ "m112": {
+  "rev": "2",
+  "at": "03/12/2026, 13:17:24",
+  "by": "mabel",
+  "note": "",
+  "choice": "SEM-01",
+  "part": "mabel",
+  "kind": "map"
+ },
+ "m113": {
+  "by": "joao",
+  "at": "03/12/2026, 11:41:17",
+  "kind": "map",
+  "choice": "SEM-01",
+  "rev": "2",
+  "note": "",
+  "part": "joao"
+ },
+ "m114": {
+  "kind": "map",
+  "choice": "SEM-03",
+  "part": "mabel",
+  "at": "03/12/2026, 13:17:36",
+  "note": "",
+  "by": "mabel",
+  "rev": "2"
+ },
+ "m115": {
+  "by": "joao",
+  "at": "03/12/2026, 11:41:27",
+  "kind": "map",
+  "note": "",
+  "choice": "SEM-05",
+  "part": "joao",
+  "rev": "2"
+ },
+ "m116": {
+  "rev": "2",
+  "kind": "map",
+  "by": "mabel",
+  "at": "03/12/2026, 13:17:30",
+  "choice": "SEM-05",
+  "note": "",
+  "part": "mabel"
+ },
+ "m117": {
+  "at": "03/12/2026, 11:42:11",
+  "by": "joao",
+  "kind": "map",
+  "note": "",
+  "rev": "2",
+  "part": "joao",
+  "choice": "SEM-05"
+ },
+ "s00": {
+  "by": "mabel",
+  "at": "02/12/2026, 23:17:15",
+  "part": "mabel",
+  "kind": "spot",
+  "choice": "SEM-01"
+ },
+ "s01": {
+  "by": "joao",
+  "at": "03/12/2026, 11:01:39",
+  "part": "joao",
+  "choice": "INT-02",
+  "kind": "spot"
+ },
+ "s02": {
+  "by": "mabel",
+  "at": "02/12/2026, 23:17:48",
+  "kind": "spot",
+  "choice": "SEM-01",
+  "part": "mabel"
+ },
+ "s03": {
+  "kind": "spot",
+  "choice": "GEN-SEM",
+  "by": "joao",
+  "at": "03/12/2026, 10:57:23",
+  "part": "joao"
+ },
+ "s04": {
+  "choice": "SEM-04",
+  "kind": "spot",
+  "at": "02/12/2026, 23:18:10",
+  "by": "mabel",
+  "part": "mabel"
+ },
+ "s05": {
+  "by": "joao",
+  "part": "joao",
+  "at": "03/12/2026, 10:57:47",
+  "kind": "spot",
+  "choice": "SEM-02"
+ },
+ "s06": {
+  "kind": "spot",
+  "by": "mabel",
+  "choice": "SEM-04",
+  "at": "02/12/2026, 23:18:34",
+  "part": "mabel"
+ },
+ "s07": {
+  "choice": "INT-03",
+  "kind": "spot",
+  "part": "joao",
+  "by": "joao",
+  "at": "03/12/2026, 10:49:20"
+ },
+ "s08": {
+  "part": "mabel",
+  "at": "02/12/2026, 23:18:55",
+  "kind": "spot",
+  "by": "mabel",
+  "choice": "SEM-02"
+ },
+ "s09": {
+  "at": "03/12/2026, 10:58:30",
+  "by": "joao",
+  "choice": "GEN-SEM",
+  "part": "joao",
+  "kind": "spot"
+ },
+ "s10": {
+  "kind": "spot",
+  "by": "mabel",
+  "at": "02/12/2026, 23:19:02",
+  "part": "mabel",
+  "choice": "INT-01"
+ },
+ "s11": {
+  "by": "joao",
+  "choice": "SEM-04",
+  "at": "03/12/2026, 12:08:22",
+  "kind": "spot",
+  "part": "joao"
+ },
+ "s12": {
+  "kind": "spot",
+  "part": "mabel",
+  "choice": "SEM-03",
+  "by": "mabel",
+  "at": "02/12/2026, 23:19:22"
+ },
+ "s13": {
+  "by": "joao",
+  "choice": "SEM-02",
+  "at": "03/12/2026, 10:58:58",
+  "part": "joao",
+  "kind": "spot"
+ },
+ "s14": {
+  "kind": "spot",
+  "choice": "SEM-01",
+  "at": "02/12/2026, 23:19:32",
+  "by": "mabel",
+  "part": "mabel"
+ },
+ "s15": {
+  "part": "joao",
+  "kind": "spot",
+  "by": "joao",
+  "at": "03/12/2026, 10:59:37",
+  "choice": "INT-02"
+ },
+ "s16": {
+  "by": "mabel",
+  "at": "02/12/2026, 23:19:44",
+  "choice": "SEM-01",
+  "part": "mabel",
+  "kind": "spot"
+ },
+ "s17": {
+  "kind": "spot",
+  "part": "joao",
+  "by": "joao",
+  "choice": "SEM-05",
+  "at": "03/12/2026, 11:02:17"
+ },
+ "s18": {
+  "part": "mabel",
+  "by": "mabel",
+  "at": "02/12/2026, 23:19:56",
+  "choice": "SEM-01",
+  "kind": "spot"
+ },
+ "s19": {
+  "kind": "spot",
+  "at": "03/12/2026, 11:02:49",
+  "choice": "INT-02",
+  "part": "joao",
+  "by": "joao"
+ },
+ "s20": {
+  "by": "mabel",
+  "at": "02/12/2026, 23:20:24",
+  "kind": "spot",
+  "choice": "SEM-02",
+  "part": "mabel"
+ },
+ "s21": {
+  "kind": "spot",
+  "at": "03/12/2026, 11:03:09",
+  "part": "joao",
+  "choice": "SEM-03",
+  "by": "joao"
+ },
+ "s22": {
+  "at": "02/12/2026, 23:20:43",
+  "by": "mabel",
+  "kind": "spot",
+  "choice": "INT-02",
+  "part": "mabel"
+ },
+ "s23": {
+  "choice": "SEM-02",
+  "kind": "spot",
+  "at": "03/12/2026, 11:03:38",
+  "part": "joao",
+  "by": "joao"
+ },
+ "s24": {
+  "part": "mabel",
+  "by": "mabel",
+  "at": "02/12/2026, 23:20:54",
+  "choice": "SEM-02",
+  "kind": "spot"
+ },
+ "s25": {
+  "kind": "spot",
+  "at": "03/12/2026, 12:08:31",
+  "choice": "SEM-04",
+  "by": "joao",
+  "part": "joao"
+ },
+ "s26": {
+  "part": "mabel",
+  "choice": "SEM-05",
+  "by": "mabel",
+  "at": "02/12/2026, 23:21:19",
+  "kind": "spot"
+ },
+ "s27": {
+  "at": "03/12/2026, 11:03:58",
+  "choice": "INT-03",
+  "by": "joao",
+  "kind": "spot",
+  "part": "joao"
+ },
+ "s28": {
+  "choice": "SEM-02",
+  "by": "mabel",
+  "at": "02/12/2026, 23:21:32",
+  "part": "mabel",
+  "kind": "spot"
+ },
+ "s29": {
+  "kind": "spot",
+  "choice": "SEM-01",
+  "by": "joao",
+  "part": "joao",
+  "at": "03/12/2026, 10:50:17"
+ }
+}

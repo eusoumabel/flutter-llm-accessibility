@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_025_accessible",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:45:25.147655+00:00",
+  "request": {
+    "sample_id": "SEM_025",
+    "variant": "accessible",
+    "category": "semantics",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Contraste de cor insuficiente",
+      "affected_code": "color: shrineBrown900.withValues(alpha: 0.6)",
+      "explanation": "O texto das categorias não selecionadas usa a cor marrom com 60% de opacidade, o que reduz o contraste em relação ao fundo e pode ficar abaixo da razão mínima de 4.5:1 exigida pela WCAG, dificultando a leitura para usuários com baixa visão. O contraste efetivo depende da cor de fundo, que não está definida no código.",
+      "confidence": "low",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1962,
+    "completion_tokens": 204,
+    "total_tokens": 2166
+  },
+  "latency_ms": 3145,
+  "request_id": "req_011ChdwsquiYdhAUjCpYDtFq"
+}
