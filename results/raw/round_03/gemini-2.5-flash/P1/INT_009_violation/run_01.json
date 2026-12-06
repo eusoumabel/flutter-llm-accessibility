@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_009_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:49:53.478528+00:00",
+  "request": {
+    "sample_id": "INT_009",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "excludeFromSemantics: true,",
+      "explanation": "O uso de excludeFromSemantics: true dentro do GestureDetector remove a árvore de semântica descendente. Embora o widget Semantics externo forneça um rótulo, a exclusão da semântica nos filhos pode interferir no comportamento esperado de acessibilidade do componente de toque customizado.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1049,
+    "completion_tokens": 120,
+    "thinking_tokens": null,
+    "total_tokens": 1169
+  },
+  "latency_ms": 940
+}

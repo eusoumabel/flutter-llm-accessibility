@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_007_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:25.862779+00:00",
+  "request": {
+    "sample_id": "INT_007",
+    "variant": "accessible",
+    "category": "interaction",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Semantics and accessible information",
+      "affected_code": "Semantics(\n      button: true,\n      label: 'Order $orderNumber, $status',\n      excludeSemantics: true,\n      onTap: onOpen,\n      child: GestureDetector(",
+      "explanation": "O uso da propriedade excludeSemantics: true no widget Semantics remove todos os descendentes da árvore de semântica, fazendo com que o rótulo e a ação definidos no Semantics possam ser ignorados ou descartados dependendo da estrutura, mas o principal problema é que o rótulo descarta a árvore interna enquanto o leitor de tela precisa acessar o conteúdo adequadamente. De acordo com as diretrizes do Flutter, Semantics com excludeSemantics: true remove os descendentes.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1095,
+    "completion_tokens": 201,
+    "thinking_tokens": null,
+    "total_tokens": 1296
+  },
+  "latency_ms": 1213
+}

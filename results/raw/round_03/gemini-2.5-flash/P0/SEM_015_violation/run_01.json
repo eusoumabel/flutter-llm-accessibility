@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_015_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:06.313496+00:00",
+  "request": {
+    "sample_id": "SEM_015",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de semântica de controle e rótulo de acessibilidade",
+      "affected_code": "GestureDetector(\n            behavior: HitTestBehavior.opaque,\n            onTap: () => onSelected(entry.key),\n            child: SizedBox(\n              width: 48,\n              height: 48,\n              child: Center(\n                child: Container(\n                  width: 32,\n                  height: 32,\n                  decoration: BoxDecoration(\n                    color: entry.value,\n                    shape: BoxShape.circle,\n                    border: Border.all(\n                      color: entry.key == selectedColor\n                          ? Colors.black\n                          : Colors.transparent,\n                      width: 3,\n                    ),\n                  ),\n                ),\n              ),\n            ),\n          )",
+      "explanation": "O uso de GestureDetector puro sem envolver em um Semantics widget faz com que leitores de tela não identifiquem o elemento como um botão interativo e não anunciem o nome da cor selecionada ou seu estado.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 554,
+    "completion_tokens": 269,
+    "thinking_tokens": null,
+    "total_tokens": 823
+  },
+  "latency_ms": 1190
+}

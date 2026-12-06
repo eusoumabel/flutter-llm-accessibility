@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_005_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:21.490581+00:00",
+  "request": {
+    "sample_id": "SEM_005",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Rótulo acessível não reflete o estado do controle",
+      "affected_code": "tooltip: 'Mute',",
+      "explanation": "O tooltip (usado como rótulo semântico) é fixo em 'Mute' independentemente do estado. Quando isMuted é verdadeiro, o leitor de tela continua anunciando 'Mute', sem informar que o som já está desativado nem que a ação é reativá-lo. O estado de alternância também não é exposto (ex.: via Semantics toggled), deixando usuários de tecnologia assistiva sem saber o estado atual.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 991,
+    "completion_tokens": 220,
+    "total_tokens": 1211
+  },
+  "latency_ms": 3325,
+  "request_id": "req_011Chdx6q4Ek5kJq6xjycD44"
+}

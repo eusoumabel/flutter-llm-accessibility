@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_002_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:42:08.628519+00:00",
+  "request": {
+    "sample_id": "INT_002",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Área de toque insuficiente",
+      "affected_code": "constraints: const BoxConstraints(),",
+      "explanation": "O IconButton tem padding zero, restrições vazias e tapTargetSize shrinkWrap, com ícone de 16px. Isso reduz a área de toque para cerca de 16x16 dp, muito abaixo do mínimo recomendado de 48x48 dp. O botão fica difícil de acionar para usuários com limitações motoras.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1197,
+    "completion_tokens": 180,
+    "total_tokens": 1377
+  },
+  "latency_ms": 2711,
+  "request_id": "req_011ChdwdPa4NDgEGJjudrX6k"
+}

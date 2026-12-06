@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_029_component",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:43:28.117137+00:00",
+  "request": {
+    "sample_id": "SEM_029",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Botão sem rótulo acessível",
+      "affected_code": "InkWell(\n            onTap: () async {\n              await Clipboard.setData(ClipboardData(text: url));\n              if (context.mounted) {\n                ScaffoldMessenger.of(context).showSnackBar(\n                  const SnackBar(content: Text('Copied to Clipboard')),\n                );\n              }\n            },\n            child: const Padding(\n              padding: EdgeInsets.symmetric(horizontal: 8, vertical: 2),\n              child: Icon(Icons.content_copy, size: 16),\n            ),\n          ),",
+      "explanation": "O InkWell contém apenas um Icon sem semanticLabel, sem Tooltip e sem Semantics. Leitores de tela anunciam apenas \"botão\", sem indicar a ação de copiar. O mesmo ocorre nos botões de QR code e zoom. Além disso, a área de toque (cerca de 32x20 dp) fica abaixo do mínimo recomendado de 48x48 dp.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 1445,
+    "completion_tokens": 386,
+    "total_tokens": 1831
+  },
+  "latency_ms": 4311,
+  "request_id": "req_011Chdwj8ZpU5pw9GXbyW3Mb"
+}

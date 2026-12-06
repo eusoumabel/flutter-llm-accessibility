@@ -1,0 +1,34 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_003_accessible",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:48:34.966085+00:00",
+  "request": {
+    "sample_id": "INT_003",
+    "variant": "accessible",
+    "category": "interaction",
+    "source_file": "accessible.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": null
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1155,
+    "completion_tokens": 10,
+    "thinking_tokens": null,
+    "total_tokens": 1165
+  },
+  "latency_ms": 691
+}

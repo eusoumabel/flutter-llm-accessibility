@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_007_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:23.052907+00:00",
+  "request": {
+    "sample_id": "INT_007",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "Semantics(\n      button: true,\n      label: 'Order $orderNumber, $status',\n      excludeSemantics: true,\n      child: GestureDetector(",
+      "explanation": "O uso de excludeSemantics: true no widget Semantics remove todos os descendentes da árvore de acessibilidade junto com seus rótulos, impedindo que o leitor de tela acesse as informações do componente.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1087,
+    "completion_tokens": 133,
+    "thinking_tokens": null,
+    "total_tokens": 1220
+  },
+  "latency_ms": 1151
+}

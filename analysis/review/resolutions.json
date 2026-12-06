@@ -1,0 +1,8 @@
+{
+ "_about": "Decisões tomadas em conjunto por Mabel e J depois da revisão individual (03/12/2026). Substituem a decisão individual do mesmo item em decisions.json.",
+ "g_SEM_024_component": {"choice": "KEEP", "note": "Seleção por foco e teclado está fora do escopo da taxonomia; sem violação.", "by": "consenso"},
+ "g_INT_008_accessible": {"choice": "KEEP", "note": "Acesso por teclado, foco ou switch está fora do escopo da taxonomia; sem violação.", "by": "consenso"},
+ "g_SEM_015_accessible": {"choice": "KEEP", "note": "O texto de entry.key é regularizado; o rótulo exposto é adequado. Sem violação.", "by": "consenso"},
+ "g_SEM_028_accessible": {"choice": "FIX", "sub": "SEM-02", "note": "O botão de impressão digital expõe o rótulo genérico fixo 'Login', que não descreve a ação de entrar por biometria.", "by": "consenso"},
+ "g_SEM_013_accessible": {"choice": "FIX", "sub": "SEM-01", "note": "As estrelas são botões separados; o conjunto precisa ser um único objeto com rótulo próprio que explicite a função de avaliação de 5 estrelas.", "by": "consenso"}
+}

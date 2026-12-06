@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_003_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:00.735082+00:00",
+  "request": {
+    "sample_id": "INT_003",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Alvo de toque pequeno",
+      "affected_code": "child: SizedBox(\n                width: 20,\n                height: 20,\n                child: Center(\n                  child: CircleAvatar(\n                    radius: 10,\n                    child: Icon(Icons.close, size: 14),\n                  ),\n                ),\n              ),",
+      "explanation": "O botão de remoção possui uma largura e altura de 20 pixels, o que está abaixo do tamanho mínimo recomendado de 48x48 pixels para alvos de toque acessíveis.",
+      "confidence": "high",
+      "severity": "medium"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 594,
+    "completion_tokens": 162,
+    "thinking_tokens": null,
+    "total_tokens": 756
+  },
+  "latency_ms": 971
+}

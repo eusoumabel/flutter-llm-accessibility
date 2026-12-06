@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_014_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:04.571492+00:00",
+  "request": {
+    "sample_id": "INT_014",
+    "variant": "component",
+    "category": "interaction",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "Image(\n            image: image,\n            fit: BoxFit.contain,\n            errorBuilder: (_, _, _) => const Center(\n              child: Text(\n                'This image could not be displayed.',\n                style: TextStyle(color: Colors.white70),\n              ),\n            ),\n          )",
+      "explanation": "O componente Image não possui uma etiqueta acessível (semanticLabel), o que impede que leitores de tela comuniquem adequadamente o conteúdo da imagem ao usuário.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1259,
+    "completion_tokens": 154,
+    "thinking_tokens": null,
+    "total_tokens": 1413
+  },
+  "latency_ms": 959
+}

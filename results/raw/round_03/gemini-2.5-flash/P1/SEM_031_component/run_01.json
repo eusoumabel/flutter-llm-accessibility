@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_031_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:38.240599+00:00",
+  "request": {
+    "sample_id": "SEM_031",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Insufficient target size",
+      "affected_code": "IconButton(\n                tooltip: 'Show Password',\n                splashRadius: 10.0,\n                onPressed: () => setState(() {\n                  _obscureText = !_obscureText;\n                }),\n                icon: _obscureText\n                    ? const Icon(Icons.visibility_off, size: 18.0)\n                    : constIcon(Icons.visibility, size: 18.0),\n              )",
+      "explanation": "O IconButton de alteração de visibilidade da senha possui restrições e um tamanho que resulta em uma área de toque inferior ao recomendado, dificultando a interação.",
+      "confidence": "medium",
+      "severity": "low"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1489,
+    "completion_tokens": 183,
+    "thinking_tokens": null,
+    "total_tokens": 1672
+  },
+  "latency_ms": 1138
+}

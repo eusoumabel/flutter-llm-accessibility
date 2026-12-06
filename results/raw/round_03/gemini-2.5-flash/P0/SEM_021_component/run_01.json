@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_021_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:12.104522+00:00",
+  "request": {
+    "sample_id": "SEM_021",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Uso incorreto de rotulo semantico de substituicao",
+      "affected_code": "semanticsLabel: '-'",
+      "explanation": "A definicao do rotulo semantico como um traco '-' sobrescreve o texto real dos spans de texto com um caractere sem sentido para leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1037,
+    "completion_tokens": 104,
+    "thinking_tokens": null,
+    "total_tokens": 1141
+  },
+  "latency_ms": 1047
+}

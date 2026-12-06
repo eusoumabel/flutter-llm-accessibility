@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_002_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:50:03.206546+00:00",
+  "request": {
+    "sample_id": "SEM_002",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "IconButton(\n          icon: const Icon(Icons.share),\n          onPressed: onShare,\n        )",
+      "explanation": "O IconButton não possui um tooltip ou uma label semântica associada ao ícone, fazendo com que leitores de tela não consigam comunicar a função do botão ao usuário.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 982,
+    "completion_tokens": 114,
+    "thinking_tokens": null,
+    "total_tokens": 1096
+  },
+  "latency_ms": 930
+}

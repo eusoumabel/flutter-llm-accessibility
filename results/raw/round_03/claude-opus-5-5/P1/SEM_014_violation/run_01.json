@@ -1,0 +1,41 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_014_violation",
+  "provider": "claude",
+  "model": "claude-opus-5-5",
+  "parameters": {
+    "effort": "low",
+    "max_tokens": 16000
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:47:27.833174+00:00",
+  "request": {
+    "sample_id": "SEM_014",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Inaccessible custom control",
+      "affected_code": "GestureDetector(\n          behavior: HitTestBehavior.opaque,\n          onTap: () => onChanged(!accepted),",
+      "explanation": "O checkbox customizado é construído com GestureDetector e Container, sem Semantics que exponha o papel de checkbox, o estado marcado/desmarcado nem um rótulo. O texto descritivo está dentro de ExcludeSemantics e o ícone de check não possui semanticLabel. Assim, o leitor de tela anuncia apenas uma ação de toque sem nome, papel ou estado, e o usuário não consegue entender nem operar o controle de forma equivalente.",
+      "confidence": "high",
+      "severity": "critical"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "end_turn",
+  "usage": {
+    "prompt_tokens": 2203,
+    "completion_tokens": 259,
+    "total_tokens": 2462
+  },
+  "latency_ms": 3669,
+  "request_id": "req_011Chdx2rEa2Ro7E8bLet5wq"
+}

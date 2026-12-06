@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "INT_010_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:51:35.825905+00:00",
+  "request": {
+    "sample_id": "INT_010",
+    "variant": "violation",
+    "category": "interaction",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Insufficient target size",
+      "affected_code": "return IconButton(\n      icon: const Icon(Icons.login),\n      iconSize: 18,\n      padding: EdgeInsets.zero,\n      constraints: const BoxConstraints(),\n      style: const ButtonStyle(\n        tapTargetSize: MaterialTapTargetSize.shrinkWrap,\n      ),\n      onPressed: onLogin,\n      tooltip: 'Login',\n    );",
+      "explanation": "O componente IconButton teve seu tamanho de área de toque reduzido abaixo do recomendado, dificultando a interação.",
+      "confidence": "high",
+      "severity": "low"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 969,
+    "completion_tokens": 158,
+    "thinking_tokens": null,
+    "total_tokens": 1127
+  },
+  "latency_ms": 976
+}

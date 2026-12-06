@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_030_component",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P1",
+  "prompt_file": "prompts/v3/P1_guidelines.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:42:46.860666+00:00",
+  "request": {
+    "sample_id": "SEM_030",
+    "variant": "component",
+    "category": "semantics",
+    "source_file": "component.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Missing accessible label",
+      "affected_code": "Semantics(\n        button: true,\n        enabled: true,\n        label: semanticsLabel ?? label,\n        onTap: onTap,\n        excludeSemantics: true,\n        child: GestureDetector(\n            onTap: onTap,\n            behavior: HitTestBehavior.opaque,\n            child: Container(\n              decoration:\n                  BoxDecoration(color: buttonColor, borderRadius: BorderRadius.circular(99999)),\n              child: Padding(\n                padding: EdgeInsets.only(\n                    top: 10,\n                    bottom: 10,\n                    left: label == null ? 10 : 16,\n                    right: label == null ? 10 : 20),\n                child: Row(\n                  spacing: 10,\n                  children: [\n                    Icon(icon, size: 28, color: buttonIconColor),\n                    if (label != null)\n                      Text(label!,\n                          style: TextStyle(\n                              fontSize: 16, fontWeight: FontWeight.w500, color: buttonIconColor))\n                  ],\n                ),\n              },\n            )))",
+      "explanation": "O uso da propriedade excludeSemantics: true no widget Semantics descarta toda a árvore de semântica descendente e mantém apenas as propriedades do próprio Semantics. Caso semanticsLabel e label sejam nulos, o componente fica sem um rótulo acessível descritivo.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 1234,
+    "completion_tokens": 361,
+    "thinking_tokens": null,
+    "total_tokens": 1595
+  },
+  "latency_ms": 1576
+}

@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_013_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:40.303175+00:00",
+  "request": {
+    "sample_id": "SEM_013",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de semântica de controle deslizante ou de grupo de rádio para os itens clicáveis",
+      "affected_code": "GestureDetector(\n            behavior: HitTestBehavior.opaque,\n            onTap: () => onRatingChanged(star),\n            child: SizedBox(\n              width: 48,\n              height: 48,\n              child: Icon(\n                star <= rating ? Icons.star : Icons.star_border,\n                color: Colors.amber,\n              ),\n            ),\n          )",
+      "explanation": "Os elementos interativos individuais que representam as estrelas utilizam GestureDetector sem propriedades semânticas adequadas (como Semantics com role de botão, valor atual ou slider), fazendo com que leitores de tela não interpretem corretamente o componente como um controle de avaliação.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 481,
+    "completion_tokens": 213,
+    "thinking_tokens": null,
+    "total_tokens": 694
+  },
+  "latency_ms": 1290
+}

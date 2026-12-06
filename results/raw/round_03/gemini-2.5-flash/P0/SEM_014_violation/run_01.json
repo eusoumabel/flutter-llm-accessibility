@@ -1,0 +1,40 @@
+{
+  "experiment_id": "EXP_ROUND_03",
+  "case_id": "SEM_014_violation",
+  "provider": "gemini",
+  "model": "gemini-2.5-flash",
+  "parameters": {
+    "temperature": 0.0
+  },
+  "round": "round_03",
+  "prompt": "P0",
+  "prompt_file": "prompts/v3/P0_zero_shot.md",
+  "response_schema": "prompts/v3/response_schema.json",
+  "run": 1,
+  "timestamp": "2026-12-03T01:44:27.908952+00:00",
+  "request": {
+    "sample_id": "SEM_014",
+    "variant": "violation",
+    "category": "semantics",
+    "source_file": "violation.dart"
+  },
+  "status": "ok",
+  "response": {
+    "violation": {
+      "type": "Falta de semântica de acessibilidade no rótulo e elemento interativo",
+      "affected_code": "ExcludeSemantics(\n            child: Text('I accept the terms and conditions'),\n          )",
+      "explanation": "O componente de texto que descreve a checkbox está envolvido em um ExcludeSemantics, o que oculta o rótulo do leitor de tela. Além disso, o GestureDetector personalizado não possui propriedades de semântica como role ou label, dificultando o uso por leitores de tela.",
+      "confidence": "high",
+      "severity": "high"
+    }
+  },
+  "valid_json": true,
+  "stop_reason": "FinishReason.STOP",
+  "usage": {
+    "prompt_tokens": 567,
+    "completion_tokens": 149,
+    "thinking_tokens": null,
+    "total_tokens": 716
+  },
+  "latency_ms": 1478
+}
